@@ -1,6 +1,6 @@
 # Historical Phase 4 acceptance matrix
 
-This matrix records the incoming Phase 4 candidate. [Final graduation release verification](../evidence/final-release/README.md)
+This matrix records the incoming Phase 4 candidate. [Final release verification](../evidence/final-release/README.md)
 
 This file supersedes the phase status in historical checkpoints, not their recorded evidence. PASS denotes an executed gate. Implementation-only or blocked gates are never counted as a pass.
 
@@ -20,7 +20,7 @@ This file supersedes the phase status in historical checkpoints, not their recor
 | Audio playback and visual acceptance | NOT VERIFIED | Requires actual browser/device |
 | Real shoulder pull-over and vehicle validation | OUT OF SCOPE / PARTIAL | Pull-over request and controlled in-lane stop only; simplified model |
 | Original blueprint compliance | NOT VERIFIED | Original blueprint unavailable |
-| Documentation, defense runbook, verification and source packaging | DELIVERED | `docs/final_report.md`, `docs/defense_checklist.md`, `scripts/verify_release.py` |
+| Documentation, review runbook, verification and source packaging | DELIVERED | `docs/final_report.md`, `docs/defense_checklist.md`, `scripts/verify_release.py` |
 
 ## Release decision
-Release candidate for local review. The automated engine/API/build gates passed; the browser gate did not pass because navigation is prohibited by the environment. No final visual or certified safety claim. Run the browser and manual checklist on the actual defense laptop before describing the project as fully ready. The 15 m target is violated in some experiments and collisions are not eliminated. A three-dimensional WebGL build is supplied; Three.js is optional and not bundled. The original plan called for React/Vite; the delivered offline UI instead uses native TypeScript DOM modules.
+Release candidate for local review. The automated engine/API/build gates passed; the browser gate did not pass because navigation is prohibited by the environment. No final visual or certified safety claim. Run the browser and manual checklist on the presentation machine before describing the project as fully ready. The 15 m target is violated in some experiments and collisions are not eliminated. A three-dimensional WebGL build is supplied; Three.js is optional and not bundled. The original plan called for React/Vite; the delivered offline UI instead uses native TypeScript DOM modules.

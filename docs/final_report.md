@@ -1,6 +1,6 @@
 # MAC Lab | Historical Phase 4 engineering report
 
-This report records the incoming Phase 4 candidate. [Final graduation release verification](../evidence/final-release/README.md) · [Development and performance checkpoints](../PROGRESS.md)
+This report records the incoming Phase 4 candidate. [Final release verification](../evidence/final-release/README.md) · [Development and performance checkpoints](../PROGRESS.md)
 
 **Release:** 0.4.0 (local research demonstration)  
 **Verification status:** automated simulation, data, API and build gates passed; browser acceptance remains blocked in the execution environment.
@@ -43,4 +43,4 @@ The normal preset observed perception-to-command p99 is 9 simulated ms. The dela
 - Chromium navigation failed with ERR_BLOCKED_BY_ADMINISTRATOR. WebGL/Three.js actual drawing, visual quality, audio playback, mobile behavior and end-to-end UI clicks have not passed browser acceptance. Optional Three.js is not bundled in this offline build. No screenshots of a successful browser session are claimed.
 
 ## Limitations and next steps
-The original blueprint document was unavailable. The 3.8 m/s² brake command is grip/jerk limited. The model uses calibrated assumptions, simplified contact detection, no true traffic micro-simulation, no realistic sensor input, no physical shoulder trajectory, no validated thermal pack or hardware, no production authentication and no certification. The package uses TypeScript DOM/WebGL because npm packages were unavailable in the development environment; the optional Three.js source adapter remains unverified. Before defense, execute the browser gates in `docs/defense_checklist.md` on the intended laptop; then compare the original blueprint line by line. Further research should expand the stress grid across seeds, model lateral/rear collisions and quantify safety/availability tradeoffs.
+The original blueprint document was unavailable. The 3.8 m/s² brake command is grip/jerk limited. The model uses calibrated assumptions, simplified contact detection, no true traffic micro-simulation, no realistic sensor input, no physical shoulder trajectory, no validated thermal pack or hardware, no production authentication and no certification. The package uses TypeScript DOM/WebGL because npm packages were unavailable in the development environment; the optional Three.js source adapter remains unverified. Before a demonstration, execute the browser gates in `docs/defense_checklist.md` on the intended laptop; then compare the original blueprint line by line. Further research should expand the stress grid across seeds, model lateral/rear collisions and quantify safety/availability tradeoffs.

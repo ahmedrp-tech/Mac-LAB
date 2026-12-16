@@ -22,10 +22,10 @@ On the revised model, A's arbitrated run stops at 10.27 m and the baseline recor
 
 ## Stage 5 closeout · 13 December 2026
 
-- The graduation build retains the Stage 2 engineering fixes. The comparison found 40 backend, engine, API contract and scene adapter files byte-identical to Stage 2. All 14 paired outcomes match Stage 4. [Evaluation comparison](evidence/stage5/evaluation-comparison.txt)
+- This build retains the Stage 2 engineering fixes. The comparison found 40 backend, engine, API contract and scene adapter files byte-identical to Stage 2. All 14 paired outcomes match Stage 4. [Evaluation comparison](evidence/stage5/evaluation-comparison.txt)
 - All nine release gates pass, including real HTTP/SSE, the paired evaluator and Playwright on the bundled Three.js renderer. [Release status](evidence/stage5/status.json)
 - **Resolved, UI:** At 320 px the camera toolbar made the page 371 px wide. The revised toolbar fits the five controls with stacked icons and labels. Playwright verified the live lab at five widths between 320 and 1536 px and comparison at 390 px. [Browser acceptance](evidence/stage5/accept-delivery.txt)
-- **Open, performance:** The RTX 3050 Laptop GPU measured 53/53/54 FPS on Low/Balanced/High in live Scenario A. SwiftShader measured 5/3/3 FPS. Measurements cover one Windows host and one wet scene. [Conditions and samples](PROGRESS.md#stage-5-graduation-release--13-december-2026)
+- **Open, performance:** The RTX 3050 Laptop GPU measured 53/53/54 FPS on Low/Balanced/High in live Scenario A. SwiftShader measured 5/3/3 FPS. Measurements cover one Windows host and one wet scene. [Conditions and samples](PROGRESS.md#stage-5-release--13-december-2026)
 - **Open, scientific scope:** Preset A's arbitrated clearance is 10.27 m against the 15 m target. The comparator shares schedules and actor placement, and differing trajectories can change exposure. The plant simplifies tire forces, contact, weather, perception and thermal behavior. Sensor graphics show illustrative coverage and ground-truth gaps. The model has no physical validation or safety certification. [Physics assumptions](docs/physics.md) · [Evaluation limits](docs/evaluation.md)
 
 ## Original Stage 1 findings

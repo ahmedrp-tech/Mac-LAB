@@ -14,13 +14,13 @@ Source: exact `mac_sim_phase3.zip`. The engine and versioned API are unchanged i
 - Hide stale canvas on reset, clear fault receipt and pending speech on reset; avoid spread argument limit for long chart ranges.
 - Added 5 Python acceptance tests and 3 TypeScript lifecycle tests. Actual physical replay for live fault schedules across three seeds. Full paired trace invariants for A/B/C/F.
 - Re-ran the complete 14-case paired evaluation. 3/14 arbitrated and 8/14 baseline collisions; both collide in 3, neither in 6, baseline only in 5, arbitration only in 0. All cases retained.
-- Added release verification CLI and Windows wrapper, optional browser dependencies, final report, acceptance matrix and defense runbook.
+- Added release verification CLI and Windows wrapper, optional browser dependencies, final report, acceptance matrix and review runbook.
 
 ## Verification
 81/81 Python tests; 24/24 scenario checks; 15/15 TypeScript tests; typecheck/build and contract check passed. Actual final HTTP smoke passed with 301 aligned frames per controller and live DYN fault on both. Browser attempt failed before navigation with `ERR_BLOCKED_BY_ADMINISTRATOR`; no actual render, audio, mobile or UI click acceptance. Three.js is not installed in shipped build; native WebGL and 2D fallback source are included. See `evidence/phase4/` and `docs/final_acceptance.md`.
 
 ## Remaining gate
-Run the browser tests and manual checklist on the defense laptop. Confirm optional Three.js path separately after installing its pinned package; do not substitute native WebGL for a verified Three.js requirement. Original blueprint compliance and physical validation remain outside verified scope. No certification claim.
+Run the browser tests and manual checklist on the presentation machine. Confirm optional Three.js path separately after installing its pinned package; do not substitute native WebGL for a verified Three.js requirement. Original blueprint compliance and physical validation remain outside verified scope. No certification claim.
 
 ## Stage 1 audit checkpoint · 12 December 2026
 
@@ -57,7 +57,7 @@ Run the browser tests and manual checklist on the defense laptop. Confirm option
 
 [Lab](evidence/stage4/dashboard.png) · [Chase](evidence/stage4/chase.png) · [Top-down](evidence/stage4/top-down.png) · [Cockpit](evidence/stage4/cockpit.png) · [Orbit](evidence/stage4/orbit.png) · [Fullscreen](evidence/stage4/fullscreen.png) · [Mobile](evidence/stage4/mobile.png)
 
-## Stage 5 graduation release · 13 December 2026
+## Stage 5 release · 13 December 2026
 
 - Refined wet asphalt, the lit campus facade, paint and glass, and the sensor overlays. Simpler distant foliage, localized light spill, and a restricted reflection pass reduce draw cost. The renderer stops drawing when paused and settled, and a route transition releases its WebGL context. Stacking icons over labels fixes the five-control camera toolbar at 320 px.
 - Profiled live Scenario A in Chrome 159 headless at 1536 × 1024, using real-time execution, one controller, and six seconds of samples per profile after warm-up. The RTX 3050 Laptop GPU used ANGLE/D3D11, driver 610.74. SwiftShader used ANGLE/Vulkan and CPU rasterization on the Ryzen 7 7735HS. Figures are median application draw rates from the renderer's reporting windows.
@@ -71,7 +71,7 @@ Run the browser tests and manual checklist on the defense laptop. Confirm option
 - Playwright ran A/B/C/F/CUSTOM and all nine fault types, checking engine outcomes and trace fields. It exercised four cameras, fullscreen, keyboard orbit, widths from 320 to 1536 px, reduced motion, context disposal, loopback-only asset loading, and both forced renderer fallbacks. [Delivery acceptance](evidence/stage5/accept-delivery.txt)
 - All nine release gates passed with 83 Python tests, 24 scenario checks, 20 frontend tests, typecheck, build, versioned contract, actual HTTP/SSE, paired evaluation, and the Three.js Playwright smoke. That smoke covered run lifecycle, fault injection, agent monitoring, results, paired trace downloads, reconnect, and logout. [Release status](evidence/stage5/status.json) · [Browser smoke](evidence/stage5/browser.txt)
 - All 14 paired evaluations matched Stage 4 except host compute timings. The CSV is byte-identical. Preset A minimum clearance measured 10.27 m, with 3 arbitrated and 8 baseline collisions across the full evaluation. [Scientific comparison](evidence/stage5/evaluation-comparison.txt)
-- `MAC-LAB-Graduation-Release.zip` includes the prebuilt UI, source, documentation, captures, evidence and in-archive SHA-256 manifest. `setup_lab.cmd` installs Python dependencies, and `run_lab.cmd` serves the local lab. [Graduation defense runbook](docs/defense_checklist.md)
+- The release ZIP includes the prebuilt UI, source, documentation, captures, evidence and in-archive SHA-256 manifest. `setup_lab.cmd` installs Python dependencies, and `run_lab.cmd` serves the local lab. [Review runbook](docs/defense_checklist.md)
 
 [Examiner entry](evidence/stage5/login.png) · [Simulation Lab](evidence/stage5/lab.png) · [Results](evidence/stage5/results.png) · [Baseline comparison](evidence/stage5/comparison.png) · [Chase](evidence/stage5/chase.png) · [Top-down](evidence/stage5/top-down.png) · [Cockpit](evidence/stage5/cockpit.png) · [Orbit](evidence/stage5/orbit.png) · [Fullscreen](evidence/stage5/fullscreen.png) · [Mobile](evidence/stage5/mobile.png)
 
@@ -143,6 +143,6 @@ Run the browser tests and manual checklist on the defense laptop. Confirm option
 - Restored the original photographic car on the landing page. The animation composites the car from `test-track.webp` over `test-track-clear.webp`, its generated empty-track continuation. The car changes position and apparent size as it drives away. Wheel rotation, contact shadows and rain are rendered with the same timing. The original still remains available when motion is reduced.
 - Chrome verified the deployed version on port 8001. The taillight centroid moved across frames, the animation respected reduced motion, the 390 px viewport fit without horizontal overflow, and the simulation entry opened. [Browser verification](output/realistic-landing/live-verification.json) · [Animation recording](output/realistic-landing/realistic-car-preview.webm)
 
-### Approved graduation build
+### Approved release build
 
-The December 15, 2026 graduation package includes the verified UI and the complete release gate results. Its paired evaluation matches the Stage 7 reference byte for byte. The package excludes local experiment data and backups. [Approved release evidence](evidence/approved-release/README.md)
+The December 15, 2026 release package includes the verified UI and the complete release gate results. Its paired evaluation matches the Stage 7 reference byte for byte. The package excludes local experiment data and backups. [Approved release evidence](evidence/approved-release/README.md)

@@ -1,12 +1,12 @@
-# Graduation defense runbook
+# Demonstration and review runbook
 
-## Before the defense
-1. Check the ZIP with `Get-FileHash .\MAC-LAB-Final-Graduation-Release.zip -Algorithm SHA256` against the supplied `.sha256`. Extract the ZIP and open its root in PowerShell.
+## Before the demonstration
+1. Check the release ZIP with `Get-FileHash .\<release>.zip -Algorithm SHA256` against the supplied `.sha256`. Extract it and open its root in PowerShell.
 2. With Python installed, run `.\setup_lab.cmd` once. Run `.\run_lab.cmd` and open http://127.0.0.1:8000/ in Edge or Chrome. The prebuilt lab runs offline after Python setup. Press Ctrl+C to stop.
 3. Click **Open simulation**, prepare Scenario A, and confirm **Three.js · 3D**. Use Balanced for the first rehearsal and switch to Low if needed. Record the active renderer when rehearsing. [Measured profiles](../PROGRESS.md)
 4. For a full repeat of the release checks, follow the [verification commands](../README.md#reproduce-verification-and-packaging). The release smoke starts a separate loopback server. Run `scripts.accept_delivery` while the demo server is running to repeat the scenario/fault and screenshot checks. Set `MAC_DELIVERY_URL` to `http://127.0.0.1:8000` and optionally `CHROMIUM_EXECUTABLE` to the installed browser.
 
-## Manual acceptance on the actual defense laptop
+## Manual acceptance on the presentation machine
 - Login: direct `/lab` without a session opens the entry page. Examiner access opens the lab, and examiner logout clears guest runs. Registered accounts keep their recorded history.
 - Prepare A, B, C, F, TRAFFIC and CUSTOM. Confirm valid form values, controls and terminal states. Compare baseline on/off. Reset and verify that the scene waits for the new run.
 - Start CUSTOM at 60 km/h for 8 s in paired mode and schedule an obstacle at 1 s (55 m). Start, pause, verify the clock holds, inject a DYN failure, then resume. Observe the agent, arbitration, fallback and event panels. Try Reconnect. Check Chase, Top-down, Cockpit, Orbit and fullscreen. In Orbit, drag or use the arrow keys. Toggle sensor coverage and use the on-screen legend to distinguish coverage from ground-truth gaps.

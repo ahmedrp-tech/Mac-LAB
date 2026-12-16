@@ -7,7 +7,7 @@
 | 1 — Core architecture, physics, safety, tests | Implemented and inherited checks passing; simulation limits retained |
 | 2 — Paired evaluation, custom faults, backend/API, live streaming, CLI, integration boundary | Implemented and tested |
 | 3 — Actual login UI, interactive React/Three.js lab, results/chart UI, browser demo | Next; not implemented here |
-| 4 — Full browser/integration verification and final graduation delivery | Pending |
+| 4 — Full browser/integration verification and final release delivery | Pending |
 
 Phase 2 added shared scenario definitions, validated configuration and fault operations, paired scheduling and baseline, trace v2 with visual/instantaneous measurements, FastAPI backend with bounded run/session services and SSE, all requested CLI flags, generated OpenAPI and TypeScript wire types, frontend API/controller/store/chart/scene adapters, and verification/evaluation scripts. Runtime source has no dummy results or placeholder endpoints. The frontend adapter layer is not a visual application and no React/Vite build is claimed.
 

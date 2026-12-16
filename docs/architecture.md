@@ -1,6 +1,6 @@
 # MAC LAB architecture
 
-## Graduation build
+## Release build
 
 Stage 7 separates the `reference-v1` course from the default `footprints-v2` driving model at the `RunConfig` boundary. The latter integrates cross-course lateral actor movement and swept axis-aligned ego contact. Navigation and SAF use reported tracks to evaluate following and lane clearance. Telemetry includes separate physical centers, in-path ground-truth gaps, and the age of the latest delivered perception summary. The same Three.js scene and replay controls read both trace versions. The authenticated workspace shell owns sidebar navigation and shows the run registry's state. [Driving model and assumptions](evaluation.md#stage-7-driving-model)
 

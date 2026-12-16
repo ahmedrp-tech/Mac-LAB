@@ -2,7 +2,7 @@
 
 A local, rule-based multi-agent driving simulation for studying automotive safety arbitration. A Python engine runs specialist agents (perception, navigation, dynamics, cabin, safety) through a supervisory arbiter and watchdog, with a paired baseline for comparison, a typed FastAPI and SSE API, and a browser lab that shows the 3D vehicle, live telemetry and per-run results.
 
-It was built as a graduation project, and it runs entirely on your machine: one Python process serves the API and a prebuilt offline web UI, so normal use needs no cloud account, external service or Node installation. See [PROGRESS.md](PROGRESS.md) for verification evidence.
+It runs entirely on your machine: one Python process serves the API and a prebuilt offline web UI, so normal use needs no cloud account, external service or Node installation. See [PROGRESS.md](PROGRESS.md) for verification evidence.
 
 | Chase view: Scenario A, rain and a stalled vehicle ahead | Cockpit view: driver's eye with live safety metrics |
 |---|---|
@@ -37,7 +37,7 @@ On macOS/Linux, use `python3 -m venv .venv` and `.venv/bin/python` instead. Pyth
 
 The frontend uses TypeScript DOM components and ES modules. The bundled Three.js primary viewport adds a licensed electric fastback, animated vehicle lights and wheels, a wet proving ground, and Chase, Top-down, Cockpit, Orbit and fullscreen inspection. Its scene consumes actual Python frames. Native WebGL and a top-down Canvas 2D view are available as fallbacks.
 
-Choose Low, Balanced, or High in the viewport to adjust graphics cost. Scenario A exercises live rain, wet-road reflections, sensor health and safety arbitration. See the [frontend guide](frontend/README.md), [asset credits](frontend/src/media/track/credits.txt), and [defense runbook](docs/defense_checklist.md).
+Choose Low, Balanced, or High in the viewport to adjust graphics cost. Scenario A exercises live rain, wet-road reflections, sensor health and safety arbitration. See the [frontend guide](frontend/README.md), [asset credits](frontend/src/media/track/credits.txt), and [review runbook](docs/defense_checklist.md).
 
 ### Rebuild the frontend after source changes
 
@@ -68,7 +68,7 @@ $env:MAC_EXPECTED_RENDERER = 'Three.js · 3D'
 .\.venv\Scripts\python.exe -m scripts.stage6_browser
 .\.venv\Scripts\python.exe -m scripts.stage7_browser
 .\.venv\Scripts\python.exe -m scripts.evaluate --driving-model reference-v1 --output output/reference-v1
-.\.venv\Scripts\python.exe -m scripts.package_release --output output/MAC-LAB-Final-Graduation-Release.zip
+.\.venv\Scripts\python.exe -m scripts.package_release --output output/MAC-LAB-Release.zip
 ```
 
 ## CLI
@@ -183,7 +183,7 @@ Sensor/weather, collision, lane geometry, thermal and power models remain simpli
 
 ## Final release verification
 
-Run `python -m scripts.verify_release --frontend --evaluate` after installing the development and frontend dependencies; add `--browser` after installing `requirements-browser.txt` and Playwright Chromium. A failing gate exits nonzero; unrequested gates are marked NOT RUN. `verify_lab.cmd` runs the verification entry point on Windows. Use the Reconnect button if telemetry cannot resume automatically. [Final evidence](evidence/final-release/README.md) · [Engineering report](docs/final_report.md) · [Defense runbook](docs/defense_checklist.md) · [Acceptance matrix](docs/final_acceptance.md)
+Run `python -m scripts.verify_release --frontend --evaluate` after installing the development and frontend dependencies; add `--browser` after installing `requirements-browser.txt` and Playwright Chromium. A failing gate exits nonzero; unrequested gates are marked NOT RUN. `verify_lab.cmd` runs the verification entry point on Windows. Use the Reconnect button if telemetry cannot resume automatically. [Final evidence](evidence/final-release/README.md) · [Engineering report](docs/final_report.md) · [Review runbook](docs/defense_checklist.md) · [Acceptance matrix](docs/final_acceptance.md)
 
 A printable report is included as `docs/MAC_Lab_Final_Report.pdf`.
 
