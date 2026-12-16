@@ -1,21 +1,31 @@
-# MAC LAB 
+# MAC LAB
 
-A local educational, rule-based multi-agent vehicle simulation with a real Python engine, paired baseline, typed API, live telemetry and an interactive browser lab. **The ZIP includes the prebuilt offline-capable UI** (`frontend/dist`); no separate frontend server or Node installation is needed for normal execution. The current build uses Three.js for the primary viewport. See [PROGRESS.md](PROGRESS.md) for the latest verification and browser evidence.
+A local, rule-based multi-agent driving simulation for studying automotive safety arbitration. A Python engine runs specialist agents (perception, navigation, dynamics, cabin, safety) through a supervisory arbiter and watchdog, with a paired baseline for comparison, a typed FastAPI and SSE API, and a browser lab that shows the 3D vehicle, live telemetry and per-run results.
 
-The December 15, 2026 approved build includes the animated landing page and updated Simulation workspace. [Approved release evidence](evidence/approved-release/README.md)
+It was built as a graduation project, and it runs entirely on your machine: one Python process serves the API and a prebuilt offline web UI, so normal use needs no cloud account, external service or Node installation. See [PROGRESS.md](PROGRESS.md) for verification evidence.
 
-## Run locally on Windows
+| Cockpit view: Scenario A with rain and a stalled vehicle | Run results: paired telemetry and safety metrics |
+|---|---|
+| ![Cockpit view](evidence/stage7/cockpit.png) | ![Run results](evidence/stage7/results.png) |
 
-Install Python 3.11 or later (verified with Python 3.13), extract the graduation ZIP, and open PowerShell in its root.
+The December 15, 2026 approved build includes the animated landing page and the updated Simulation workspace. [Approved release evidence](evidence/approved-release/README.md)
+
+## Run locally
+
+Requires Python 3.11 or later (verified with Python 3.13). On Windows, from PowerShell:
 
 ```powershell
+git clone https://github.com/ahmedrp-tech/Mac-LAB.git
+Set-Location Mac-LAB
 .\setup_lab.cmd
 .\run_lab.cmd
 ```
 
+`setup_lab.cmd` creates `.venv` and installs the pinned requirements. `run_lab.cmd` starts the local server. If you are working from the packaged release ZIP instead, extract it and run the same two commands from its root.
+
 Open **http://127.0.0.1:8000/**. Choose **Create account** for a local account, **Sign in** to reopen it, or **Open simulation** for a temporary examiner session. On the Simulation page, configure a scenario, then select **Prepare experiment** and **Start**. Inject or schedule faults, pause, resume, stop or reset. For terminal runs, replay actual frames or open Results and use **Export results** to download CSV, JSON or a PDF report. Account history persists after sign-out and restart. Examiner history is temporary. [Database guide](docs/database.md)
 
-If port 8000 is occupied, start the extracted copy with `.\run_lab.cmd --port 8001` and open **http://127.0.0.1:8001/**. On first launch the package creates a clean local database. [Release verification and measurements](evidence/final-release/README.md)
+If port 8000 is occupied, start the local copy with `.\run_lab.cmd --port 8001` and open **http://127.0.0.1:8001/**. On first launch the package creates a clean local database. [Release verification and measurements](evidence/final-release/README.md)
 
 The collapsible workspace sidebar links the dashboard, simulation, experiments, and architecture. The **Traffic course** supports physical traffic, optional pedestrian and cyclist actors, and scheduled obstacle removal. New runs use `footprints-v2`. The original 14-case evaluation remains available as `reference-v1`. [Versioned evaluation and limits](docs/evaluation.md#stage-7-driving-model)
 
