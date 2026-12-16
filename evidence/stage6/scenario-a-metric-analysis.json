@@ -1,0 +1,104 @@
+{
+  "scenario": "A",
+  "seed": 42,
+  "in_path_width_m": 1.9,
+  "controllers": {
+    "arbitrated": {
+      "summary": {
+        "min_distance_m": 10.266780806231184,
+        "min_ttc_s": 2.3245578298084335,
+        "min_margin_m": 5.336954354637442,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": 40,
+        "stopping_time_s": 6.657,
+        "stop_completed": true,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": true
+      },
+      "recorded_minimum_gap_sample": {
+        "t_ms": 6720,
+        "distance_m": 10.266780806231184,
+        "margin_m": 10.266780806231184,
+        "speed_kmh": 0.0,
+        "lateral_m": 0.0,
+        "target_lateral_m": 0.0
+      },
+      "recorded_minimum_margin_sample": {
+        "t_ms": 220,
+        "distance_m": 90.29579752500008,
+        "margin_m": 5.336963640933476,
+        "speed_kmh": 88.78225499999999,
+        "lateral_m": 0.0,
+        "target_lateral_m": 0.0
+      },
+      "last_in_path_sample": {
+        "t_ms": 16000,
+        "distance_m": 10.266780806231184,
+        "margin_m": 10.266780806231184,
+        "speed_kmh": 0.0,
+        "lateral_m": 0.0,
+        "target_lateral_m": 0.0
+      },
+      "next_frame": null
+    },
+    "baseline": {
+      "summary": {
+        "min_distance_m": 47.124997153743905,
+        "min_ttc_s": 1.884999886149756,
+        "min_margin_m": -40.11184495151926,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": false
+      },
+      "recorded_minimum_gap_sample": {
+        "t_ms": 1940,
+        "distance_m": 47.2749971537439,
+        "margin_m": -39.96184495151927,
+        "speed_kmh": 90.0,
+        "lateral_m": -1.893599999999935,
+        "target_lateral_m": -3.6
+      },
+      "recorded_minimum_margin_sample": {
+        "t_ms": 1940,
+        "distance_m": 47.2749971537439,
+        "margin_m": -39.96184495151927,
+        "speed_kmh": 90.0,
+        "lateral_m": -1.893599999999935,
+        "target_lateral_m": -3.6
+      },
+      "last_in_path_sample": {
+        "t_ms": 1940,
+        "distance_m": 47.2749971537439,
+        "margin_m": -39.96184495151927,
+        "speed_kmh": 90.0,
+        "lateral_m": -1.893599999999935,
+        "target_lateral_m": -3.6
+      },
+      "next_frame": {
+        "t_ms": 1950,
+        "distance_m": null,
+        "margin_m": null,
+        "speed_kmh": 90.0,
+        "lateral_m": -1.9038857142856487,
+        "target_lateral_m": -3.6,
+        "obstacles": [
+          {
+            "id": "obj-1",
+            "kind": "unknown",
+            "distance_m": 47.02499715374391,
+            "position_m": 95.77499715374222,
+            "lateral_m": 0.0,
+            "speed_ms": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

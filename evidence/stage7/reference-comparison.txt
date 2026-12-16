@@ -1,0 +1,1 @@
+The 14 reference-v1 cases reproduce Stage 6 after excluding only host wall-clock compute timing. The paired CSV is byte-identical.

@@ -1,0 +1,48 @@
+INFO:     Started server process [20176]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:54638 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54639 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /lab HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /results/abcdef HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /api/v1/unknown HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54639 - "GET /assets/no-such.js HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54639 - "GET /api/v1/catalog HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:54639 - "GET /assets/main.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /assets/ui/dom.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /assets/pages/results.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /assets/ui/charts.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /assets/features/results/series.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /assets/api/client.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /assets/pages/lab.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /assets/simulation/renderer.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /assets/simulation/geometry.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /assets/simulation/scene-model.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /assets/app/run-controller.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /assets/features/simulation/telemetry-store.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /assets/features/simulation/fault-form.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /assets/pages/login.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /assets/app.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /assets/renderer-config.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "POST /api/v1/auth/demo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /api/v1/catalog HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "POST /api/v1/runs HTTP/1.1" 201 Created
+INFO:     127.0.0.1:54639 - "POST /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3/faults HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54639 - "POST /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3/control HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "POST /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3/control HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "POST /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3/control HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3/stream HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54642 - "POST /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3/faults HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54642 - "GET /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3/results HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54642 - "GET /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3/frames?controller=arbitrated&offset=100&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54642 - "GET /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3/trace?controller=arbitrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54642 - "GET /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3/frames?controller=baseline&offset=100&limit=50 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54642 - "GET /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3/trace?controller=baseline HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54642 - "POST /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3/control HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54642 - "POST /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3/control HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54642 - "POST /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3/control HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54642 - "POST /api/v1/auth/logout HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:54642 - "GET /api/v1/runs/afe0bda3b9ba436b8a63b0160674dfd3 HTTP/1.1" 401 Unauthorized

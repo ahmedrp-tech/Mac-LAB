@@ -1,0 +1,3 @@
+41 backend, engine, renderer and generated API source files match the Stage 2 build byte for byte.
+All 14 paired cases match Stage 2 after excluding host compute timings. The evaluation CSV is byte-identical.
+Preset A minimum clearance: 10.266781 m. Collision counts: 3 arbitrated, 8 baseline.

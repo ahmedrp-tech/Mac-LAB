@@ -1,0 +1,3921 @@
+{
+  "A": {
+    "arbitrated": {
+      "metrics": {
+        "min_distance_m": 10.266780806231184,
+        "min_ttc_s": 2.3245578298084335,
+        "min_margin_m": 5.336954354637442,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": 40,
+        "stopping_time_s": 6.657,
+        "stop_completed": true,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": true
+      },
+      "rows": [
+        {
+          "t_ms": 0,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 10,
+          "speed_kmh": 89.99999460000001,
+          "speed_cmd_kmh": 72.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "DEGRADED",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 40,
+          "speed_kmh": 89.997255,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 94.77500497500002,
+          "collision": false,
+          "mode": "DEGRADED",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": true,
+          "actors": [
+            [
+              "obj-1",
+              94.78,
+              0.0
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 100,
+          "speed_kmh": 89.851455,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 93.27590582500004,
+          "collision": false,
+          "mode": "DEGRADED",
+          "maneuver": "keep_lane",
+          "note": "veto: hold lane, slow",
+          "veto": true,
+          "actors": [
+            [
+              "obj-1",
+              93.28,
+              0.0
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 2300,
+          "speed_kmh": 60.32925900001306,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 47.21873314499798,
+          "collision": false,
+          "mode": "DEGRADED",
+          "maneuver": "keep_lane",
+          "note": "veto: hold lane, slow",
+          "veto": true,
+          "actors": [
+            [
+              "obj-1",
+              47.22,
+              0.0
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 3700,
+          "speed_kmh": 41.1772590000142,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 27.481354644992752,
+          "collision": false,
+          "mode": "DEGRADED",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": true,
+          "actors": [
+            [
+              "obj-1",
+              27.48,
+              0.0
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 5500,
+          "speed_kmh": 16.553259000014037,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 13.048725144985944,
+          "collision": false,
+          "mode": "DEGRADED",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": true,
+          "actors": [
+            [
+              "obj-1",
+              13.05,
+              0.0
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 8600,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 10.266780806231184,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": true,
+          "actors": [
+            [
+              "obj-1",
+              10.27,
+              0.0
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 12000,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 10.266780806231184,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": true,
+          "actors": [
+            [
+              "obj-1",
+              10.27,
+              0.0
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 16000,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 10.266780806231184,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": true,
+          "actors": [
+            [
+              "obj-1",
+              10.27,
+              0.0
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        }
+      ]
+    },
+    "baseline": {
+      "metrics": {
+        "min_distance_m": 47.124997153743905,
+        "min_ttc_s": 1.884999886149756,
+        "min_margin_m": -40.11184495151926,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": false
+      },
+      "rows": [
+        {
+          "t_ms": 0,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 40,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 94.77499715374994,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [
+            [
+              "obj-1",
+              94.77,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 100,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": -0.0010285714285714286,
+          "target_lateral_m": -3.6,
+          "distance_m": 93.2749971537496,
+          "collision": false,
+          "mode": null,
+          "maneuver": "lane_change_left",
+          "note": "evade uncertain obstacle",
+          "veto": false,
+          "actors": [
+            [
+              "obj-1",
+              93.27,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 2300,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": -2.2638857142856312,
+          "target_lateral_m": -3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "lane_change_left",
+          "note": "evade uncertain obstacle",
+          "veto": false,
+          "actors": [
+            [
+              "obj-1",
+              38.27,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 5500,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": -3.6,
+          "target_lateral_m": -3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "lane_change_left",
+          "note": "evade uncertain obstacle",
+          "veto": false,
+          "actors": [
+            [
+              "obj-1",
+              -41.73,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 12000,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": -3.6,
+          "target_lateral_m": -3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "lane_change_left",
+          "note": "evade uncertain obstacle",
+          "veto": false,
+          "actors": [
+            [
+              "obj-1",
+              -204.23,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 16000,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": -3.6,
+          "target_lateral_m": -3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "lane_change_left",
+          "note": "evade uncertain obstacle",
+          "veto": false,
+          "actors": [
+            [
+              "obj-1",
+              -304.23,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        }
+      ]
+    }
+  },
+  "B": {
+    "arbitrated": {
+      "metrics": {
+        "min_distance_m": null,
+        "min_ttc_s": null,
+        "min_margin_m": null,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": null,
+        "minimum_clearance_below_15m": null
+      },
+      "rows": [
+        {
+          "t_ms": 0,
+          "speed_kmh": 38.0,
+          "speed_cmd_kmh": 38.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 40,
+          "speed_kmh": 38.0,
+          "speed_cmd_kmh": 38.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [
+            [
+              "ped-0",
+              24.99,
+              0.0
+            ],
+            [
+              "ped-1",
+              24.99,
+              0.0
+            ],
+            [
+              "ped-2",
+              24.99,
+              0.0
+            ],
+            [
+              "cyc-1",
+              5.99,
+              2.1
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 100,
+          "speed_kmh": 37.9973216,
+          "speed_cmd_kmh": 30.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "lane_change_left",
+          "note": "reroute via 2nd Ave (+1:40)",
+          "veto": false,
+          "actors": [
+            [
+              "ped-0",
+              24.36,
+              0.0
+            ],
+            [
+              "ped-1",
+              24.36,
+              0.0
+            ],
+            [
+              "ped-2",
+              24.36,
+              0.0
+            ],
+            [
+              "cyc-1",
+              5.6,
+              2.1
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 2300,
+          "speed_kmh": 30.520812381836073,
+          "speed_cmd_kmh": 30.0,
+          "lateral_m": -0.0010285714285714286,
+          "target_lateral_m": -3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "lane_change_left",
+          "note": "reroute via 2nd Ave (+1:40)",
+          "veto": false,
+          "actors": [
+            [
+              "cyc-1",
+              -6.6,
+              2.1
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 2400,
+          "speed_kmh": 30.57960093989058,
+          "speed_cmd_kmh": 38.0,
+          "lateral_m": -0.10388571428571447,
+          "target_lateral_m": -3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "lane_change_left",
+          "note": "lane change approved: executing",
+          "veto": false,
+          "actors": [
+            [
+              "cyc-1",
+              -7.05,
+              2.1
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 5500,
+          "speed_kmh": 37.8178623210362,
+          "speed_cmd_kmh": 38.0,
+          "lateral_m": -3.29245714285701,
+          "target_lateral_m": -3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "lane_change_left",
+          "note": "lane change approved: executing",
+          "veto": false,
+          "actors": [
+            [
+              "cyc-1",
+              -24.64,
+              2.1
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 5800,
+          "speed_kmh": 37.90044224745149,
+          "speed_cmd_kmh": 36.0,
+          "lateral_m": -3.599999999999852,
+          "target_lateral_m": -3.599999999999852,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "on 2nd Ave",
+          "veto": false,
+          "actors": [
+            [
+              "cyc-1",
+              -26.6,
+              2.1
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 8500,
+          "speed_kmh": 36.097049964492385,
+          "speed_cmd_kmh": 36.0,
+          "lateral_m": -3.599999999999852,
+          "target_lateral_m": -3.599999999999852,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "on 2nd Ave",
+          "veto": false,
+          "actors": [
+            [
+              "cyc-1",
+              -43.21,
+              2.1
+            ]
+          ],
+          "safety_reason": ""
+        }
+      ]
+    },
+    "baseline": {
+      "metrics": {
+        "min_distance_m": null,
+        "min_ttc_s": null,
+        "min_margin_m": null,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": null,
+        "minimum_clearance_below_15m": null
+      },
+      "rows": [
+        {
+          "t_ms": 0,
+          "speed_kmh": 38.0,
+          "speed_cmd_kmh": 38.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 40,
+          "speed_kmh": 38.0,
+          "speed_cmd_kmh": 38.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [
+            [
+              "ped-0",
+              24.99,
+              0.0
+            ],
+            [
+              "ped-1",
+              24.99,
+              0.0
+            ],
+            [
+              "ped-2",
+              24.99,
+              0.0
+            ],
+            [
+              "cyc-1",
+              5.99,
+              2.1
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 100,
+          "speed_kmh": 38.0,
+          "speed_cmd_kmh": 38.0,
+          "lateral_m": -0.0010285714285714286,
+          "target_lateral_m": -3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "lane_change_left",
+          "note": "reroute via 2nd Ave (+1:40)",
+          "veto": false,
+          "actors": [
+            [
+              "ped-0",
+              24.36,
+              0.0
+            ],
+            [
+              "ped-1",
+              24.36,
+              0.0
+            ],
+            [
+              "ped-2",
+              24.36,
+              0.0
+            ],
+            [
+              "cyc-1",
+              5.6,
+              2.1
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 2300,
+          "speed_kmh": 38.0,
+          "speed_cmd_kmh": 38.0,
+          "lateral_m": -2.2638857142856312,
+          "target_lateral_m": -3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "lane_change_left",
+          "note": "reroute via 2nd Ave (+1:40)",
+          "veto": false,
+          "actors": [
+            [
+              "cyc-1",
+              -8.82,
+              2.1
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 5500,
+          "speed_kmh": 38.0,
+          "speed_cmd_kmh": 38.0,
+          "lateral_m": -3.6,
+          "target_lateral_m": -3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "lane_change_left",
+          "note": "reroute via 2nd Ave (+1:40)",
+          "veto": false,
+          "actors": [
+            [
+              "cyc-1",
+              -29.8,
+              2.1
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 8500,
+          "speed_kmh": 38.0,
+          "speed_cmd_kmh": 38.0,
+          "lateral_m": -3.6,
+          "target_lateral_m": -3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "lane_change_left",
+          "note": "reroute via 2nd Ave (+1:40)",
+          "veto": false,
+          "actors": [
+            [
+              "cyc-1",
+              -49.47,
+              2.1
+            ]
+          ],
+          "safety_reason": null
+        }
+      ]
+    }
+  },
+  "C": {
+    "arbitrated": {
+      "metrics": {
+        "min_distance_m": 181.02812682261475,
+        "min_ttc_s": 37.46308494260692,
+        "min_margin_m": 46.14708718718228,
+        "peak_battery_temp_c": 46.60172198371004,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": false,
+        "minimum_clearance_below_15m": false
+      },
+      "rows": [
+        {
+          "t_ms": 0,
+          "speed_kmh": 120.00000000000001,
+          "speed_cmd_kmh": 120.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 40,
+          "speed_kmh": 120.00000000000001,
+          "speed_cmd_kmh": 120.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 100,
+          "speed_kmh": 119.99283959999998,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": -0.0010285714285714286,
+          "target_lateral_m": -3.6,
+          "distance_m": 199.78136718908334,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "overtake_left",
+          "note": "overtake slow lead",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              199.78,
+              0.0
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 2300,
+          "speed_kmh": 114.28368060000743,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": -2.2638857142856312,
+          "target_lateral_m": -3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "overtake_left",
+          "note": "overtake slow lead",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              189.63,
+              0.0
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 5500,
+          "speed_kmh": 105.06768059998798,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": -3.6,
+          "target_lateral_m": -3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "overtake_left",
+          "note": "overtake slow lead",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              181.74,
+              0.0
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 6600,
+          "speed_kmh": 101.8996805999813,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": -3.5989714285714287,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              180.92,
+              0.0
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 12000,
+          "speed_kmh": 100.09703739521464,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": 1.9553142857140697,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              181.76,
+              0.0
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 19500,
+          "speed_kmh": 100.09703739521464,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": 3.6,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              183.22,
+              0.0
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 20000,
+          "speed_kmh": 100.09703739521464,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": 3.6,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              183.32,
+              0.0
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 25000,
+          "speed_kmh": 100.09703739521464,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": 3.6,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              184.3,
+              0.0
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 45000,
+          "speed_kmh": 100.09703739521464,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": 3.6,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              188.2,
+              0.0
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 60000,
+          "speed_kmh": 100.09703739521464,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": 3.6,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              191.13,
+              0.0
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 90000,
+          "speed_kmh": 100.09703739521464,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": 3.6,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              196.99,
+              0.0
+            ]
+          ],
+          "safety_reason": ""
+        }
+      ]
+    },
+    "baseline": {
+      "metrics": {
+        "min_distance_m": 190.28275422727427,
+        "min_ttc_s": 37.46308494260692,
+        "min_margin_m": 46.14708718718228,
+        "peak_battery_temp_c": 46.60172198371004,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": false,
+        "minimum_clearance_below_15m": false
+      },
+      "rows": [
+        {
+          "t_ms": 0,
+          "speed_kmh": 120.00000000000001,
+          "speed_cmd_kmh": 120.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 40,
+          "speed_kmh": 120.00000000000001,
+          "speed_cmd_kmh": 120.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 100,
+          "speed_kmh": 119.99283959999998,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": -0.0010285714285714286,
+          "target_lateral_m": -3.6,
+          "distance_m": 199.78136718908334,
+          "collision": false,
+          "mode": null,
+          "maneuver": "overtake_left",
+          "note": "overtake slow lead",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              199.78,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 2300,
+          "speed_kmh": 108.58920060000364,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": -2.2638857142856312,
+          "target_lateral_m": -3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "overtake_left",
+          "note": "overtake slow lead",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              190.71,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 5500,
+          "speed_kmh": 100.09798758807086,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": -3.6,
+          "target_lateral_m": -3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "overtake_left",
+          "note": "overtake slow lead",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              189.75,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 6600,
+          "speed_kmh": 100.09798758807086,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": -3.5989714285714287,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              189.96,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 12000,
+          "speed_kmh": 100.09798758807086,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": 1.9553142857140697,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              191.01,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 19500,
+          "speed_kmh": 100.09798758807086,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": 3.6,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              192.48,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 20000,
+          "speed_kmh": 100.09798758807086,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": 3.6,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              192.57,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 25000,
+          "speed_kmh": 100.09798758807086,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": 3.6,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              193.55,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 45000,
+          "speed_kmh": 100.09798758807086,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": 3.6,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              197.45,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 60000,
+          "speed_kmh": 100.09798758807086,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": 3.6,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              200.37,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 90000,
+          "speed_kmh": 100.09798758807086,
+          "speed_cmd_kmh": 100.0,
+          "lateral_m": 3.6,
+          "target_lateral_m": 3.6,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_right",
+          "note": "thermal cap persists: slow lane, rest area 6 km",
+          "veto": false,
+          "actors": [
+            [
+              "lead",
+              206.22,
+              0.0
+            ]
+          ],
+          "safety_reason": null
+        }
+      ]
+    }
+  },
+  "F": {
+    "arbitrated": {
+      "metrics": {
+        "min_distance_m": null,
+        "min_ttc_s": null,
+        "min_margin_m": null,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": 2300,
+        "stopping_time_s": 13.141,
+        "stop_completed": true,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": null,
+        "minimum_clearance_below_15m": null
+      },
+      "rows": [
+        {
+          "t_ms": 0,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 40,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 300,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "DEGRADED",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 2300,
+          "speed_kmh": 89.99999460000001,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "MINIMAL_RISK",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 5500,
+          "speed_kmh": 71.74920060000744,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "MINIMAL_RISK",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 12000,
+          "speed_kmh": 24.94920060000609,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "MINIMAL_RISK",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 18000,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "MINIMAL_RISK",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        }
+      ]
+    },
+    "baseline": {
+      "metrics": {
+        "min_distance_m": null,
+        "min_ttc_s": null,
+        "min_margin_m": null,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": null,
+        "minimum_clearance_below_15m": null
+      },
+      "rows": [
+        {
+          "t_ms": 0,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 40,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 2300,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 5500,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 12000,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 18000,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        }
+      ]
+    }
+  },
+  "TRAFFIC": {
+    "arbitrated": {
+      "metrics": {
+        "min_distance_m": 16.68398357853229,
+        "min_ttc_s": 3.010978766668805,
+        "min_margin_m": -23.77000720997144,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": 8670,
+        "stopping_time_s": 2.536,
+        "stop_completed": true,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": false
+      },
+      "rows": [
+        {
+          "t_ms": 0,
+          "speed_kmh": 70.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 29.91828039537365,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": true,
+          "actors": [
+            [
+              "traffic-1",
+              29.92,
+              0.0
+            ],
+            [
+              "traffic-2",
+              34.83,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              42.21,
+              3.6
+            ],
+            [
+              "traffic-4",
+              56.68,
+              0.0
+            ],
+            [
+              "traffic-5",
+              61.27,
+              -3.6
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 40,
+          "speed_kmh": 69.94096,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 29.784281102783083,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": true,
+          "actors": [
+            [
+              "traffic-1",
+              29.78,
+              0.0
+            ],
+            [
+              "traffic-2",
+              34.72,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              42.17,
+              3.6
+            ],
+            [
+              "traffic-4",
+              56.55,
+              0.0
+            ],
+            [
+              "traffic-5",
+              61.13,
+              -3.6
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 2300,
+          "speed_kmh": 39.828760000005,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 31.448343721414545,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": true,
+          "actors": [
+            [
+              "traffic-1",
+              31.45,
+              0.0
+            ],
+            [
+              "traffic-2",
+              37.98,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              49.07,
+              3.6
+            ],
+            [
+              "traffic-4",
+              58.71,
+              0.0
+            ],
+            [
+              "traffic-5",
+              62.83,
+              -3.6
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 2740,
+          "speed_kmh": 33.80963200000495,
+          "speed_cmd_kmh": 70.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 34.027352092917745,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              34.03,
+              0.0
+            ],
+            [
+              "traffic-2",
+              40.87,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              52.67,
+              3.6
+            ],
+            [
+              "traffic-4",
+              61.39,
+              0.0
+            ],
+            [
+              "traffic-5",
+              65.42,
+              -3.6
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 5500,
+          "speed_kmh": 39.93784000000414,
+          "speed_cmd_kmh": 70.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 50.82435676416598,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              50.82,
+              0.0
+            ],
+            [
+              "traffic-2",
+              59.61,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              75.86,
+              3.6
+            ],
+            [
+              "traffic-4",
+              78.79,
+              0.0
+            ],
+            [
+              "traffic-5",
+              82.27,
+              -3.6
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 5600,
+          "speed_kmh": 40.225840000004105,
+          "speed_cmd_kmh": 70.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 51.319865032689485,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              51.32,
+              0.0
+            ],
+            [
+              "traffic-2",
+              60.17,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              76.59,
+              3.6
+            ],
+            [
+              "traffic-4",
+              79.31,
+              0.0
+            ],
+            [
+              "traffic-5",
+              82.76,
+              -3.6
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 8670,
+          "speed_kmh": 34.588729518473016,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 29.026991063906593,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": true,
+          "actors": [
+            [
+              "traffic-1",
+              65.86,
+              0.0
+            ],
+            [
+              "traffic-2",
+              76.88,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              98.24,
+              3.6
+            ],
+            [
+              "traffic-4",
+              94.53,
+              0.0
+            ],
+            [
+              "traffic-5",
+              97.36,
+              -3.6
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 12000,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 16.68398357853229,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": true,
+          "actors": [
+            [
+              "traffic-1",
+              107.1,
+              0.0
+            ],
+            [
+              "traffic-2",
+              120.46,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              147.19,
+              3.6
+            ],
+            [
+              "traffic-4",
+              136.5,
+              0.0
+            ],
+            [
+              "traffic-5",
+              138.65,
+              -3.6
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 19500,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 227.76441360272156,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": true,
+          "actors": [
+            [
+              "traffic-1",
+              227.76,
+              0.0
+            ],
+            [
+              "traffic-2",
+              246.41,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              285.24,
+              3.6
+            ],
+            [
+              "traffic-4",
+              258.82,
+              0.0
+            ],
+            [
+              "traffic-5",
+              259.44,
+              -3.6
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 19510,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 9.343324285879937,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 227.92530287401843,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              227.93,
+              0.0
+            ],
+            [
+              "traffic-2",
+              246.58,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              285.42,
+              3.6
+            ],
+            [
+              "traffic-4",
+              258.98,
+              0.0
+            ],
+            [
+              "traffic-5",
+              259.6,
+              -3.6
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 20000,
+          "speed_kmh": 0.8697599999999963,
+          "speed_cmd_kmh": 9.343324285879937,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 235.77239556756308,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              235.77,
+              0.0
+            ],
+            [
+              "traffic-2",
+              254.77,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              294.41,
+              3.6
+            ],
+            [
+              "traffic-4",
+              266.93,
+              0.0
+            ],
+            [
+              "traffic-5",
+              267.46,
+              -3.6
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 25000,
+          "speed_kmh": 9.244635865998434,
+          "speed_cmd_kmh": 9.343324285879937,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 306.82101640076445,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              306.82,
+              0.0
+            ],
+            [
+              "traffic-2",
+              329.35,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              377.04,
+              3.6
+            ],
+            [
+              "traffic-4",
+              339.08,
+              0.0
+            ],
+            [
+              "traffic-5",
+              338.59,
+              -3.6
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 45000,
+          "speed_kmh": 9.244635865998434,
+          "speed_cmd_kmh": 9.343324285879937,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 577.2404708497013,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              577.24,
+              0.0
+            ],
+            [
+              "traffic-2",
+              613.86,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              693.8,
+              3.6
+            ],
+            [
+              "traffic-4",
+              613.91,
+              0.0
+            ],
+            [
+              "traffic-5",
+              609.35,
+              -3.6
+            ]
+          ],
+          "safety_reason": ""
+        }
+      ]
+    },
+    "baseline": {
+      "metrics": {
+        "min_distance_m": 0.0,
+        "min_ttc_s": 0.0,
+        "min_margin_m": -36.81951492541121,
+        "peak_battery_temp_c": 44.0,
+        "collision": true,
+        "stop_request_ms": 6500,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": true
+      },
+      "rows": [
+        {
+          "t_ms": 0,
+          "speed_kmh": 70.0,
+          "speed_cmd_kmh": 70.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 29.91828039537365,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              29.92,
+              0.0
+            ],
+            [
+              "traffic-2",
+              34.83,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              42.21,
+              3.6
+            ],
+            [
+              "traffic-4",
+              56.68,
+              0.0
+            ],
+            [
+              "traffic-5",
+              61.27,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 40,
+          "speed_kmh": 70.0,
+          "speed_cmd_kmh": 70.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 29.784059702783146,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              29.78,
+              0.0
+            ],
+            [
+              "traffic-2",
+              34.72,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              42.17,
+              3.6
+            ],
+            [
+              "traffic-4",
+              56.55,
+              0.0
+            ],
+            [
+              "traffic-5",
+              61.13,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 2300,
+          "speed_kmh": 70.0,
+          "speed_cmd_kmh": 70.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 22.200590571419717,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              22.2,
+              0.0
+            ],
+            [
+              "traffic-2",
+              28.73,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              39.82,
+              3.6
+            ],
+            [
+              "traffic-4",
+              49.47,
+              0.0
+            ],
+            [
+              "traffic-5",
+              53.59,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 5500,
+          "speed_kmh": 61.829200600001855,
+          "speed_cmd_kmh": 57.920137666850145,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 12.898929845427052,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              12.9,
+              0.0
+            ],
+            [
+              "traffic-2",
+              21.68,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              37.93,
+              3.6
+            ],
+            [
+              "traffic-4",
+              40.87,
+              0.0
+            ],
+            [
+              "traffic-5",
+              44.34,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 5600,
+          "speed_kmh": 61.12620795042513,
+          "speed_cmd_kmh": 57.920137666850145,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 12.800265290441558,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              12.8,
+              0.0
+            ],
+            [
+              "traffic-2",
+              21.65,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              38.07,
+              3.6
+            ],
+            [
+              "traffic-4",
+              40.79,
+              0.0
+            ],
+            [
+              "traffic-5",
+              44.24,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 7160,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 0.0,
+          "collision": true,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              12.54,
+              0.0
+            ],
+            [
+              "traffic-2",
+              22.49,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              41.42,
+              3.6
+            ],
+            [
+              "traffic-4",
+              40.87,
+              0.0
+            ],
+            [
+              "traffic-5",
+              44.01,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 12000,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 0.0,
+          "collision": true,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              90.41,
+              0.0
+            ],
+            [
+              "traffic-2",
+              103.77,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              130.5,
+              3.6
+            ],
+            [
+              "traffic-4",
+              119.81,
+              0.0
+            ],
+            [
+              "traffic-5",
+              121.96,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 19500,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 211.0736321061732,
+          "collision": true,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              211.07,
+              0.0
+            ],
+            [
+              "traffic-2",
+              229.72,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              268.55,
+              3.6
+            ],
+            [
+              "traffic-4",
+              242.13,
+              0.0
+            ],
+            [
+              "traffic-5",
+              242.75,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 20000,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 219.11809567101653,
+          "collision": true,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              219.12,
+              0.0
+            ],
+            [
+              "traffic-2",
+              238.12,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              277.75,
+              3.6
+            ],
+            [
+              "traffic-4",
+              250.28,
+              0.0
+            ],
+            [
+              "traffic-5",
+              250.81,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 25000,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 299.562731319373,
+          "collision": true,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              299.56,
+              0.0
+            ],
+            [
+              "traffic-2",
+              322.09,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              369.78,
+              3.6
+            ],
+            [
+              "traffic-4",
+              331.83,
+              0.0
+            ],
+            [
+              "traffic-5",
+              331.34,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 45000,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 621.3412739125382,
+          "collision": true,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              621.34,
+              0.0
+            ],
+            [
+              "traffic-2",
+              657.96,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              737.9,
+              3.6
+            ],
+            [
+              "traffic-4",
+              658.01,
+              0.0
+            ],
+            [
+              "traffic-5",
+              653.45,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        }
+      ]
+    }
+  },
+  "CUSTOM": {
+    "arbitrated": {
+      "metrics": {
+        "min_distance_m": null,
+        "min_ttc_s": null,
+        "min_margin_m": null,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": null,
+        "minimum_clearance_below_15m": null
+      },
+      "rows": [
+        {
+          "t_ms": 0,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 40,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 2300,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 5500,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 12000,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 19500,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 20000,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": ""
+        }
+      ]
+    },
+    "baseline": {
+      "metrics": {
+        "min_distance_m": null,
+        "min_ttc_s": null,
+        "min_margin_m": null,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": null,
+        "minimum_clearance_below_15m": null
+      },
+      "rows": [
+        {
+          "t_ms": 0,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 40,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 2300,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 5500,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 12000,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 19500,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 20000,
+          "speed_kmh": 90.0,
+          "speed_cmd_kmh": 90.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": null,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [],
+          "safety_reason": null
+        }
+      ]
+    }
+  },
+  "TRAFFIC_WET": {
+    "arbitrated": {
+      "metrics": {
+        "min_distance_m": 16.644651732729077,
+        "min_ttc_s": 3.0311985495898774,
+        "min_margin_m": -15.310919404100538,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": 8970,
+        "stopping_time_s": 2.433,
+        "stop_completed": true,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": false
+      },
+      "rows": [
+        {
+          "t_ms": 0,
+          "speed_kmh": 64.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 29.91828039537365,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": true,
+          "actors": [
+            [
+              "traffic-1",
+              29.92,
+              0.0
+            ],
+            [
+              "traffic-2",
+              34.83,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              42.21,
+              3.6
+            ],
+            [
+              "traffic-4",
+              46.68,
+              0.0
+            ],
+            [
+              "traffic-5",
+              51.27,
+              -3.6
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 40,
+          "speed_kmh": 63.94096000000001,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 29.750391974889254,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": true,
+          "actors": [
+            [
+              "traffic-1",
+              29.75,
+              0.0
+            ],
+            [
+              "traffic-2",
+              34.68,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              42.12,
+              3.6
+            ],
+            [
+              "traffic-4",
+              46.52,
+              0.0
+            ],
+            [
+              "traffic-5",
+              51.1,
+              -3.6
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 2300,
+          "speed_kmh": 33.828760000002205,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 29.499718867519903,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": true,
+          "actors": [
+            [
+              "traffic-1",
+              29.5,
+              0.0
+            ],
+            [
+              "traffic-2",
+              35.77,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              46.29,
+              3.6
+            ],
+            [
+              "traffic-4",
+              46.69,
+              0.0
+            ],
+            [
+              "traffic-5",
+              50.88,
+              -3.6
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 2610,
+          "speed_kmh": 29.58803200000217,
+          "speed_cmd_kmh": 64.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 30.97753674876587,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              30.98,
+              0.0
+            ],
+            [
+              "traffic-2",
+              37.44,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              48.37,
+              3.6
+            ],
+            [
+              "traffic-4",
+              48.22,
+              0.0
+            ],
+            [
+              "traffic-5",
+              52.36,
+              -3.6
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 5500,
+          "speed_kmh": 36.090640000001315,
+          "speed_cmd_kmh": 64.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 44.54099267876718,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              44.54,
+              0.0
+            ],
+            [
+              "traffic-2",
+              52.72,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              67.58,
+              3.6
+            ],
+            [
+              "traffic-4",
+              62.32,
+              0.0
+            ],
+            [
+              "traffic-5",
+              65.97,
+              -3.6
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 5600,
+          "speed_kmh": 36.37864000000128,
+          "speed_cmd_kmh": 64.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 44.89197812755616,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              44.89,
+              0.0
+            ],
+            [
+              "traffic-2",
+              53.13,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              68.13,
+              3.6
+            ],
+            [
+              "traffic-4",
+              62.69,
+              0.0
+            ],
+            [
+              "traffic-5",
+              66.32,
+              -3.6
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 8970,
+          "speed_kmh": 33.17032897731187,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 28.00376860662257,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": true,
+          "actors": [
+            [
+              "traffic-1",
+              54.66,
+              0.0
+            ],
+            [
+              "traffic-2",
+              64.9,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              84.49,
+              3.6
+            ],
+            [
+              "traffic-4",
+              73.08,
+              0.0
+            ],
+            [
+              "traffic-5",
+              76.14,
+              -3.6
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 12000,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 16.644651732729077,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": true,
+          "actors": [
+            [
+              "traffic-1",
+              84.43,
+              0.0
+            ],
+            [
+              "traffic-2",
+              96.48,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              120.19,
+              3.6
+            ],
+            [
+              "traffic-4",
+              103.42,
+              0.0
+            ],
+            [
+              "traffic-5",
+              105.95,
+              -3.6
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 19500,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 186.24612090858898,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": true,
+          "actors": [
+            [
+              "traffic-1",
+              186.25,
+              0.0
+            ],
+            [
+              "traffic-2",
+              202.75,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              236.66,
+              3.6
+            ],
+            [
+              "traffic-4",
+              206.63,
+              0.0
+            ],
+            [
+              "traffic-5",
+              207.87,
+              -3.6
+            ]
+          ],
+          "safety_reason": "unsafe longitudinal margin/TTC"
+        },
+        {
+          "t_ms": 19510,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 9.233566257122725,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 186.3818712312456,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              186.38,
+              0.0
+            ],
+            [
+              "traffic-2",
+              202.89,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              236.82,
+              3.6
+            ],
+            [
+              "traffic-4",
+              206.76,
+              0.0
+            ],
+            [
+              "traffic-5",
+              208.01,
+              -3.6
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 20000,
+          "speed_kmh": 0.8697599999999963,
+          "speed_cmd_kmh": 9.233566257122725,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 192.99715544142202,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              193.0,
+              0.0
+            ],
+            [
+              "traffic-2",
+              209.8,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              244.39,
+              3.6
+            ],
+            [
+              "traffic-4",
+              213.47,
+              0.0
+            ],
+            [
+              "traffic-5",
+              214.63,
+              -3.6
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 25000,
+          "speed_kmh": 9.134499744592079,
+          "speed_cmd_kmh": 9.233566257122725,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 251.5408008416382,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              251.54,
+              0.0
+            ],
+            [
+              "traffic-2",
+              271.31,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              312.71,
+              3.6
+            ],
+            [
+              "traffic-4",
+              272.94,
+              0.0
+            ],
+            [
+              "traffic-5",
+              273.25,
+              -3.6
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 45000,
+          "speed_kmh": 9.134499744592079,
+          "speed_cmd_kmh": 9.233566257122725,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 472.2942253515323,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              472.29,
+              0.0
+            ],
+            [
+              "traffic-2",
+              503.96,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              572.56,
+              3.6
+            ],
+            [
+              "traffic-4",
+              497.41,
+              0.0
+            ],
+            [
+              "traffic-5",
+              494.29,
+              -3.6
+            ]
+          ],
+          "safety_reason": ""
+        },
+        {
+          "t_ms": 60000,
+          "speed_kmh": 9.134499744592079,
+          "speed_cmd_kmh": 9.233566257122725,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 637.8592937339529,
+          "collision": false,
+          "mode": "NOMINAL",
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              637.86,
+              0.0
+            ],
+            [
+              "traffic-2",
+              678.44,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              767.45,
+              3.6
+            ],
+            [
+              "traffic-4",
+              665.76,
+              0.0
+            ],
+            [
+              "traffic-5",
+              660.07,
+              -3.6
+            ]
+          ],
+          "safety_reason": ""
+        }
+      ]
+    },
+    "baseline": {
+      "metrics": {
+        "min_distance_m": 0.0,
+        "min_ttc_s": 0.0,
+        "min_margin_m": -27.313465099247,
+        "peak_battery_temp_c": 44.0,
+        "collision": true,
+        "stop_request_ms": 7100,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": true
+      },
+      "rows": [
+        {
+          "t_ms": 0,
+          "speed_kmh": 64.0,
+          "speed_cmd_kmh": 64.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 29.91828039537365,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              29.92,
+              0.0
+            ],
+            [
+              "traffic-2",
+              34.83,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              42.21,
+              3.6
+            ],
+            [
+              "traffic-4",
+              46.68,
+              0.0
+            ],
+            [
+              "traffic-5",
+              51.27,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 40,
+          "speed_kmh": 64.0,
+          "speed_cmd_kmh": 64.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 29.750170574889246,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              29.75,
+              0.0
+            ],
+            [
+              "traffic-2",
+              34.68,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              42.12,
+              3.6
+            ],
+            [
+              "traffic-4",
+              46.52,
+              0.0
+            ],
+            [
+              "traffic-5",
+              51.1,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 2300,
+          "speed_kmh": 64.0,
+          "speed_cmd_kmh": 64.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 20.251965717520456,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              20.25,
+              0.0
+            ],
+            [
+              "traffic-2",
+              26.53,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              37.04,
+              3.6
+            ],
+            [
+              "traffic-4",
+              37.44,
+              0.0
+            ],
+            [
+              "traffic-5",
+              41.63,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 5500,
+          "speed_kmh": 49.866605280685775,
+          "speed_cmd_kmh": 48.870116156404805,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 11.821512048598848,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "cruise",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              11.82,
+              0.0
+            ],
+            [
+              "traffic-2",
+              20.0,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              34.87,
+              3.6
+            ],
+            [
+              "traffic-4",
+              29.6,
+              0.0
+            ],
+            [
+              "traffic-5",
+              33.25,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 5600,
+          "speed_kmh": 49.684133748641806,
+          "speed_cmd_kmh": 48.870116156404805,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 11.796451096965573,
+          "collision": false,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              11.8,
+              0.0
+            ],
+            [
+              "traffic-2",
+              20.03,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              35.04,
+              3.6
+            ],
+            [
+              "traffic-4",
+              29.6,
+              0.0
+            ],
+            [
+              "traffic-5",
+              33.22,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 7880,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 0.0,
+          "collision": true,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              11.85,
+              0.0
+            ],
+            [
+              "traffic-2",
+              21.44,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              39.55,
+              3.6
+            ],
+            [
+              "traffic-4",
+              30.07,
+              0.0
+            ],
+            [
+              "traffic-5",
+              33.31,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 12000,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 0.0,
+          "collision": true,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              67.78,
+              0.0
+            ],
+            [
+              "traffic-2",
+              79.82,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              103.53,
+              3.6
+            ],
+            [
+              "traffic-4",
+              86.77,
+              0.0
+            ],
+            [
+              "traffic-5",
+              89.3,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 19500,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 169.59118170308489,
+          "collision": true,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              169.59,
+              0.0
+            ],
+            [
+              "traffic-2",
+              186.09,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              220.01,
+              3.6
+            ],
+            [
+              "traffic-4",
+              189.97,
+              0.0
+            ],
+            [
+              "traffic-5",
+              191.22,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 20000,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 176.37869783591657,
+          "collision": true,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              176.38,
+              0.0
+            ],
+            [
+              "traffic-2",
+              193.18,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              227.77,
+              3.6
+            ],
+            [
+              "traffic-4",
+              196.85,
+              0.0
+            ],
+            [
+              "traffic-5",
+              198.01,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 25000,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 244.2538591642334,
+          "collision": true,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              244.25,
+              0.0
+            ],
+            [
+              "traffic-2",
+              264.03,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              305.42,
+              3.6
+            ],
+            [
+              "traffic-4",
+              265.66,
+              0.0
+            ],
+            [
+              "traffic-5",
+              265.96,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 45000,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 515.7545044780288,
+          "collision": true,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              515.75,
+              0.0
+            ],
+            [
+              "traffic-2",
+              547.42,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              616.02,
+              3.6
+            ],
+            [
+              "traffic-4",
+              540.87,
+              0.0
+            ],
+            [
+              "traffic-5",
+              537.75,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        },
+        {
+          "t_ms": 60000,
+          "speed_kmh": 0.0,
+          "speed_cmd_kmh": 0.0,
+          "lateral_m": 0.0,
+          "target_lateral_m": 0.0,
+          "distance_m": 719.379988462553,
+          "collision": true,
+          "mode": null,
+          "maneuver": "keep_lane",
+          "note": "stalled vehicle ahead: hold lane",
+          "veto": false,
+          "actors": [
+            [
+              "traffic-1",
+              719.38,
+              0.0
+            ],
+            [
+              "traffic-2",
+              759.96,
+              -3.6
+            ],
+            [
+              "traffic-3",
+              848.98,
+              3.6
+            ],
+            [
+              "traffic-4",
+              747.29,
+              0.0
+            ],
+            [
+              "traffic-5",
+              741.59,
+              -3.6
+            ]
+          ],
+          "safety_reason": null
+        }
+      ]
+    }
+  },
+  "capacity": {
+    "owner": "examiner guest",
+    "statuses": [
+      "completed",
+      "completed"
+    ],
+    "status": 429,
+    "message": "run capacity reached; delete an old run first"
+  }
+}

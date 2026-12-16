@@ -1,0 +1,2 @@
+14 original paired cases match Stage 5 after excluding only host wall-clock compute timings. CSV byte-identical.
+Scenario A arbitrated/baseline minimum clearance: 10.266781 m / 47.124997 m.

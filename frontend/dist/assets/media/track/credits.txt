@@ -1,0 +1,30 @@
+MAC LAB — Track and vehicle assets
+
+Electric Fastback by Vinish.dev, Creative Commons Attribution 4.0 International
+Source: https://vinish.dev/free-3d-models/realistic-cars
+Original file: https://models.vinish.dev/realistic-cars/electric-fastback.glb
+License: https://creativecommons.org/licenses/by/4.0/
+MAC LAB groups similar materials and simplifies geometry with glTF Transform and
+meshoptimizer. The GLB retains the original attribution. The scene rotates,
+recolors, and animates it, and road actors reuse selected exterior geometry.
+
+Asphalt Track by Dimitrios Savva, Poly Haven, CC0 1.0 Universal
+Source: https://polyhaven.com/a/asphalt_track
+MAC LAB resamples the color, openGL normal, and roughness maps to 512px WebP.
+
+Evening Road 01 (Pure Sky) by Jarod Guest and Sergej Majboroda, Poly Haven,
+CC0 1.0 Universal
+Source: https://polyhaven.com/a/evening_road_01_puresky
+MAC LAB bundles the 1K HDR file for lighting and the visible sky.
+CC0 terms: https://creativecommons.org/publicdomain/zero/1.0/
+
+Three.js and its bundled add-ons are MIT-licensed.
+Bundled text: /assets/vendor/three/LICENSE
+Source: https://threejs.org/
+
+The test facility and its canvas facade, road props, vegetation, light spill,
+rain, sensor graphics, and generic pedestrian/cyclist models are constructed
+by MAC LAB at runtime. No external texture is used for the facility facade.
+The locally bundled examiner landing artwork is a generated concept image.
+It is separate from the interactive simulation and telemetry.
+Stage 6 animates local crops and layered weather over that same artwork.

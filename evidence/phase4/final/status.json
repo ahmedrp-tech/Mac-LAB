@@ -1,0 +1,61 @@
+{
+  "note": "Final gates collected from individually completed invocations; initial combined runner was interrupted by tool timeout, then remaining gates executed individually. Browser failed due to managed navigation policy.",
+  "gates": [
+    {
+      "gate": "python_tests",
+      "status": "PASS",
+      "log": "python_tests.txt"
+    },
+    {
+      "gate": "scenario_checks",
+      "status": "PASS",
+      "log": "scenario_checks.txt"
+    },
+    {
+      "gate": "contract",
+      "status": "PASS",
+      "log": "contract.txt"
+    },
+    {
+      "gate": "frontend_tests",
+      "status": "PASS",
+      "log": "frontend_tests.txt"
+    },
+    {
+      "gate": "typecheck_and_build",
+      "status": "PASS",
+      "log": "build_check.txt"
+    },
+    {
+      "gate": "http_smoke",
+      "status": "PASS",
+      "log": "http_smoke.txt"
+    },
+    {
+      "gate": "evaluation",
+      "status": "PASS",
+      "log": "../evaluation_run.txt"
+    },
+    {
+      "gate": "browser",
+      "status": "BLOCKED",
+      "log": "browser.txt"
+    },
+    {
+      "gate": "three_runtime",
+      "status": "NOT RUN",
+      "log": null
+    }
+  ],
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "dependencies": {
+      "fastapi": "0.128.2",
+      "pydantic": "2.13.5",
+      "uvicorn": "0.48.0",
+      "httpx": "0.28.1",
+      "playwright": "1.57.0"
+    }
+  }
+}

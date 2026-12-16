@@ -1,0 +1,64 @@
+[
+  {
+    "profile": "low",
+    "buffer": [
+      592,
+      325
+    ],
+    "windowFPS": [
+      1,
+      4,
+      4,
+      4
+    ],
+    "medianFPS": 4.0,
+    "sampledDrawCalls": [
+      107
+    ],
+    "sampledTriangles": [
+      114388
+    ]
+  },
+  {
+    "profile": "balanced",
+    "buffer": [
+      987,
+      543
+    ],
+    "windowFPS": [
+      2,
+      2,
+      2,
+      3
+    ],
+    "medianFPS": 2.0,
+    "sampledDrawCalls": [
+      133,
+      277
+    ],
+    "sampledTriangles": [
+      152891,
+      306696
+    ]
+  },
+  {
+    "profile": "high",
+    "buffer": [
+      987,
+      543
+    ],
+    "windowFPS": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "medianFPS": 2.0,
+    "sampledDrawCalls": [
+      277
+    ],
+    "sampledTriangles": [
+      306696
+    ]
+  }
+]

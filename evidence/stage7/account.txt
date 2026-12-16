@@ -1,0 +1,2 @@
+PASS artwork motion, fallback, account, saved setup, real traffic, messages, replay, charts, CSV/PDF/JSON
+PASS Windows server restart, unchanged recorded trace, account re-entry, guest isolation, responsive navigation and local assets

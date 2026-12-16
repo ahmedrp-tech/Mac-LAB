@@ -1,0 +1,359 @@
+{
+  "TRAFFIC": {
+    "metrics": {
+      "arbitrated": {
+        "min_distance_m": 27.792151106322645,
+        "min_ttc_s": 8.907230121930796,
+        "min_margin_m": -23.77000720997144,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": false
+      },
+      "baseline": {
+        "min_distance_m": 25.016220400316666,
+        "min_ttc_s": 8.790608430149764,
+        "min_margin_m": -24.407456378104428,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": false
+      }
+    },
+    "config": {
+      "scenario": "TRAFFIC",
+      "seed": 42,
+      "duration_ms": 45000,
+      "speed_kmh": 70.0,
+      "mu": 0.8,
+      "rain": 0.0,
+      "visibility_m": 180.0,
+      "delay_ms": 0,
+      "jitter_ms": 0,
+      "compare_baseline": true,
+      "faults": [],
+      "traffic": {
+        "vehicle_count": 7,
+        "traffic_speed_kmh": 64.0,
+        "density": "moderate",
+        "lanes": 3,
+        "stationary_obstacle": true,
+        "pedestrians": false,
+        "cyclists": true,
+        "recovery": true
+      },
+      "driving_model": "footprints-v2"
+    },
+    "rows": [
+      "Collision outcome\tNo collision\tNo collision\t—",
+      "Minimum measured clearance\t27.79 m\t25.02 m\t+2.78 m",
+      "Minimum TTC\t8.91 s\t8.79 s\t+0.12 s",
+      "Time to requested stop\tNot completed\tNot completed\t—",
+      "Peak battery temperature\t44.00 °C\t44.00 °C\t0.00 °C",
+      "Minimum stopping margin\t-23.77 m\t-24.41 m\t+0.64 m",
+      "Stopping margin target\tBreached\tBreached\t—",
+      "Observed reaction p99\t9.0 ms\t—\t—",
+      "Expired messages\t0\t0\t—",
+      "Final mode\tNOMINAL\t—\t—"
+    ],
+    "veto_onsets_ms": [
+      0
+    ],
+    "final_navigation": {
+      "maneuver": "keep_lane",
+      "v_kmh": 58.30038104975608,
+      "overtake": false,
+      "note": "Passing in the left lane; wait for clearance behind before returning",
+      "p_req_kw": 8.0
+    },
+    "final_lateral_m": -3.599999999999852
+  },
+  "C": {
+    "metrics": {
+      "arbitrated": {
+        "min_distance_m": 104.0583278764983,
+        "min_ttc_s": 10.042301312753905,
+        "min_margin_m": -37.32576063764638,
+        "peak_battery_temp_c": 46.60172198371004,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": false
+      },
+      "baseline": {
+        "min_distance_m": 104.64809837650002,
+        "min_ttc_s": 10.35794822680434,
+        "min_margin_m": -32.683729233751336,
+        "peak_battery_temp_c": 46.60172198371004,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": false
+      }
+    },
+    "config": {
+      "scenario": "C",
+      "seed": 42,
+      "duration_ms": 90000,
+      "speed_kmh": 120.0,
+      "mu": 0.8,
+      "rain": 0.0,
+      "visibility_m": 1000.0,
+      "delay_ms": 0,
+      "jitter_ms": 0,
+      "compare_baseline": true,
+      "faults": [],
+      "driving_model": "footprints-v2"
+    },
+    "rows": [
+      "Collision outcome\tNo collision\tNo collision\t—",
+      "Minimum measured clearance\t104.06 m\t104.65 m\t-0.59 m",
+      "Minimum TTC\t10.04 s\t10.36 s\t-0.32 s",
+      "Time to requested stop\tNot completed\tNot completed\t—",
+      "Peak battery temperature\t46.60 °C\t46.60 °C\t0.00 °C",
+      "Minimum stopping margin\t-37.33 m\t-32.68 m\t-4.64 m",
+      "Stopping margin target\tBreached\tBreached\t—",
+      "Observed reaction p99\t9.0 ms\t—\t—",
+      "Expired messages\t0\t0\t—",
+      "Final mode\tNOMINAL\t—\t—"
+    ]
+  },
+  "B": {
+    "metrics": {
+      "arbitrated": {
+        "min_distance_m": 16.63173654555553,
+        "min_ttc_s": 3.56603450032773,
+        "min_margin_m": 15.419080855465317,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": 1030,
+        "stopping_time_s": 2.618,
+        "stop_completed": true,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": false,
+        "minimum_clearance_below_15m": false
+      },
+      "baseline": {
+        "min_distance_m": 10.763370625806077,
+        "min_ttc_s": 2.172711278976992,
+        "min_margin_m": 6.543511660122296,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": true
+      }
+    },
+    "config": {
+      "scenario": "B",
+      "seed": 42,
+      "duration_ms": 14500,
+      "speed_kmh": 38.0,
+      "mu": 0.8,
+      "rain": 0.0,
+      "visibility_m": 500.0,
+      "delay_ms": 0,
+      "jitter_ms": 0,
+      "compare_baseline": true,
+      "faults": [],
+      "driving_model": "footprints-v2"
+    },
+    "rows": [
+      "Collision outcome\tNo collision\tNo collision\t—",
+      "Minimum measured clearance\t16.63 m\t10.76 m\t+5.87 m",
+      "Minimum TTC\t3.57 s\t2.17 s\t+1.39 s",
+      "Time to requested stop\t2.62 s\tNot completed\t—",
+      "Peak battery temperature\t44.00 °C\t44.00 °C\t0.00 °C",
+      "Minimum stopping margin\t15.42 m\t6.54 m\t+8.88 m",
+      "Stopping margin target\tMet\tBreached\t—",
+      "Observed reaction p99\t9.0 ms\t—\t—",
+      "Expired messages\t0\t0\t—",
+      "Final mode\tNOMINAL\t—\t—"
+    ]
+  },
+  "F": {
+    "metrics": {
+      "arbitrated": {
+        "min_distance_m": null,
+        "min_ttc_s": null,
+        "min_margin_m": null,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": 2300,
+        "stopping_time_s": 13.141,
+        "stop_completed": true,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": null,
+        "minimum_clearance_below_15m": null
+      },
+      "baseline": {
+        "min_distance_m": null,
+        "min_ttc_s": null,
+        "min_margin_m": null,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": null,
+        "minimum_clearance_below_15m": null
+      }
+    },
+    "config": {
+      "scenario": "F",
+      "seed": 42,
+      "duration_ms": 18000,
+      "speed_kmh": 90.0,
+      "mu": 0.8,
+      "rain": 0.0,
+      "visibility_m": 1000.0,
+      "delay_ms": 0,
+      "jitter_ms": 0,
+      "compare_baseline": true,
+      "faults": [],
+      "driving_model": "footprints-v2"
+    },
+    "rows": [
+      "Collision outcome\tNo collision\tNo collision\t—",
+      "Minimum measured clearance\t—\t—\t—",
+      "Minimum TTC\t—\t—\t—",
+      "Time to requested stop\t13.14 s\tNot completed\t—",
+      "Peak battery temperature\t44.00 °C\t44.00 °C\t0.00 °C",
+      "Minimum stopping margin\t—\t—\t—",
+      "Stopping margin target\tNot observed\tNot observed\t—",
+      "Observed reaction p99\t9.0 ms\t—\t—",
+      "Expired messages\t2\t0\t—",
+      "Final mode\tMINIMAL RISK\t—\t—"
+    ]
+  },
+  "CUSTOM": {
+    "metrics": {
+      "arbitrated": {
+        "min_distance_m": 0.0,
+        "min_ttc_s": 0.0,
+        "min_margin_m": -55.27360015789469,
+        "peak_battery_temp_c": 44.0,
+        "collision": true,
+        "stop_request_ms": 1030,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": true
+      },
+      "baseline": {
+        "min_distance_m": 0.0,
+        "min_ttc_s": 0.0,
+        "min_margin_m": -78.55359015504209,
+        "peak_battery_temp_c": 44.0,
+        "collision": true,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": true
+      }
+    },
+    "config": {
+      "scenario": "CUSTOM",
+      "seed": 42,
+      "duration_ms": 20000,
+      "speed_kmh": 90.0,
+      "mu": 0.8,
+      "rain": 0.0,
+      "visibility_m": 1000.0,
+      "delay_ms": 0,
+      "jitter_ms": 0,
+      "compare_baseline": true,
+      "faults": [],
+      "driving_model": "footprints-v2"
+    },
+    "rows": [
+      "Collision outcome\tCollision\tCollision\t—",
+      "Minimum measured clearance\t0.00 m\t0.00 m\t0.00 m",
+      "Minimum TTC\t0.00 s\t0.00 s\t0.00 s",
+      "Time to requested stop\tNot completed\tNot completed\t—",
+      "Peak battery temperature\t44.00 °C\t44.00 °C\t0.00 °C",
+      "Minimum stopping margin\t-55.27 m\t-78.55 m\t+23.28 m",
+      "Stopping margin target\tBreached\tBreached\t—",
+      "Observed reaction p99\t9.0 ms\t—\t—",
+      "Expired messages\t1\t0\t—",
+      "Final mode\tNOMINAL\t—\t—"
+    ]
+  },
+  "A": {
+    "metrics": {
+      "arbitrated": {
+        "min_distance_m": 10.266780806231184,
+        "min_ttc_s": 2.3245578298084335,
+        "min_margin_m": 5.336954354637442,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": 40,
+        "stopping_time_s": 6.657,
+        "stop_completed": true,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": true
+      },
+      "baseline": {
+        "min_distance_m": 0.0,
+        "min_ttc_s": 0.0,
+        "min_margin_m": -45.381620666576545,
+        "peak_battery_temp_c": 44.0,
+        "collision": true,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": true
+      }
+    },
+    "config": {
+      "scenario": "A",
+      "seed": 42,
+      "duration_ms": 16000,
+      "speed_kmh": 90.0,
+      "mu": 0.4,
+      "rain": 0.0,
+      "visibility_m": 40.0,
+      "delay_ms": 0,
+      "jitter_ms": 0,
+      "compare_baseline": true,
+      "faults": [],
+      "driving_model": "footprints-v2"
+    },
+    "rows": [
+      "Collision outcome\tNo collision\tCollision\t—",
+      "Minimum measured clearance\t10.27 m\t0.00 m\t+10.27 m",
+      "Minimum TTC\t2.32 s\t0.00 s\t+2.32 s",
+      "Time to requested stop\t6.66 s\tNot completed\t—",
+      "Peak battery temperature\t44.00 °C\t44.00 °C\t0.00 °C",
+      "Minimum stopping margin\t5.34 m\t-45.38 m\t+50.72 m",
+      "Stopping margin target\tBreached\tBreached\t—",
+      "Observed reaction p99\t9.0 ms\t—\t—",
+      "Expired messages\t2\t0\t—",
+      "Final mode\tNOMINAL\t—\t—"
+    ]
+  }
+}

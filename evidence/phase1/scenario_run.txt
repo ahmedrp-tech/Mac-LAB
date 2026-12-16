@@ -1,0 +1,255 @@
+SCENARIO A — Sudden obstacle in heavy rain, 90 km/h
+
+[      T+0 ms] STEP 1  Cruise
+Initial conditions
+              LIVE cabin.advisory#1 0/400ms | limits.envelope#1 0/20ms | plan.proposal#1 0/200ms | safety.decision#1 0/20ms | world.state#1 0/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+              CLAMP v: nav=90.0 safety=inf thermal=inf mode=inf gate=inf -> 90.0 km/h | p: demand=19.0 limit=120.0 -> 19.0 kW
+              STATE v=90.0 km/h  margin=inf m (min 15)  P=18.7 kW (limit 120)  regen=0.0 kW  pack=44.0 C  mode=Nominal
+
+[      T+1 ms] STEP 2  Rain spike
+Single camera degradation
+[      T+1 ms] MODE Nominal -> Degraded  (camera confidence < 0.5 (re-weight, cap -20%))
+              LIVE cabin.advisory#1 1/400ms | limits.envelope#1 1/20ms | plan.proposal#1 1/200ms | safety.decision#1 1/20ms | world.state#1 1/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+              CLAMP v: nav=90.0 safety=inf thermal=inf mode=inf gate=inf -> 90.0 km/h | p: demand=19.0 limit=120.0 -> 19.0 kW
+              STATE v=90.0 km/h  margin=inf m (min 15)  P=18.7 kW (limit 120)  regen=0.0 kW  pack=44.0 C  mode=Degraded
+
+[     T+32 ms] STEP 3  Object appears
+Stationary obstacle introduced at 95 m
+              LIVE cabin.advisory#1 32/400ms | limits.envelope#4 2/20ms | plan.proposal#1 32/200ms | safety.decision#4 2/20ms | world.state#1 32/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+              CLAMP v: nav=90.0 safety=inf thermal=inf mode=72.0 gate=inf -> 72.0 km/h | p: demand=19.0 limit=120.0 -> 19.0 kW
+              STATE v=90.0 km/h  margin=inf m (min 15)  P=17.4 kW (limit 120)  regen=1.3 kW  pack=44.0 C  mode=Degraded
+
+[    T+120 ms] STEP 4  Hazard response
+Periodic agents have run
+              LIVE cabin.advisory#1 120/400ms | hazard.event#1 87/100ms | limits.envelope#13 0/20ms | plan.proposal#2 20/200ms | safety.decision#13 0/20ms | world.state#4 21/66ms
+              RULE R0 'Safety veto'  (applied: R0, R2, R3)
+                   - track conf 0.58 < 0.60: speed gate 55.8 km/h over 40 m
+                   - veto: clamp to safe envelope, brake 3.8 m/s2
+              CLAMP v: nav=63.7 safety=0.0 thermal=inf mode=0.0 gate=55.8 -> 0.0 km/h | p: demand=9.0 limit=120.0 -> 9.0 kW | propulsion request suppressed for stop
+              STATE v=89.7 km/h  margin=6 m (min 15)  P=3.6 kW (limit 120)  regen=15.0 kW  pack=44.0 C  mode=Degraded
+[    T+134 ms] TTL DROP hazard.event #1 from PER: age 101 ms > ttl 100 ms (on expiry)
+
+[   T+3.600 s] STEP 5  Classification
+Camera recovers; same physical obstacle
+              LIVE cabin.advisory#19 0/400ms | limits.envelope#361 0/20ms | plan.proposal#37 0/200ms | safety.decision#361 0/20ms | world.state#110 3/66ms
+              RULE R0 'Safety veto'  (applied: R0, R2, R3)
+                   - track conf 0.58 < 0.60: speed gate 55.8 km/h over 40 m
+                   - veto: clamp to safe envelope, brake 3.8 m/s2
+              CLAMP v: nav=26.6 safety=0.0 thermal=inf mode=0.0 gate=55.8 -> 0.0 km/h | p: demand=3.0 limit=120.0 -> 3.0 kW | propulsion request suppressed for stop
+              STATE v=42.5 km/h  margin=8 m (min 15)  P=-10.0 kW (limit 120)  regen=15.0 kW  pack=43.8 C  mode=Degraded
+[   T+3.731 s] TTL DROP hazard.event #2 from PER: age 101 ms > ttl 100 ms (on expiry)
+[   T+8.599 s] MODE Degraded -> Nominal  (faults clear for 5 s)
+
+[   T+8.700 s] STEP 6  Recovery window
+Actual physics and fault recovery
+              LIVE cabin.advisory#44 100/400ms | limits.envelope#871 0/20ms | plan.proposal#88 0/200ms | safety.decision#871 0/20ms | world.state#264 21/66ms
+              RULE R0 'Safety veto'  (applied: R0, R3)
+                   - veto: clamp to safe envelope, brake 3.8 m/s2
+              CLAMP v: nav=0.0 safety=0.0 thermal=inf mode=0.0 gate=inf -> 0.0 km/h | p: demand=2.0 limit=120.0 -> 2.0 kW | propulsion request suppressed for stop
+              STATE v=0.0 km/h  margin=10 m (min 15)  P=2.0 kW (limit 120)  regen=0.0 kW  pack=43.6 C  mode=Nominal
+
+[  T+16.000 s] STEP 7  End of observation
+No forced target values
+              LIVE cabin.advisory#81 0/400ms | limits.envelope#1601 0/20ms | plan.proposal#161 0/200ms | safety.decision#1601 0/20ms | world.state#485 28/66ms
+              RULE R0 'Safety veto'  (applied: R0, R3)
+                   - veto: clamp to safe envelope, brake 3.8 m/s2
+              CLAMP v: nav=0.0 safety=0.0 thermal=inf mode=0.0 gate=inf -> 0.0 km/h | p: demand=2.0 limit=120.0 -> 2.0 kW | propulsion request suppressed for stop
+              STATE v=0.0 km/h  margin=10 m (min 15)  P=2.0 kW (limit 120)  regen=0.0 kW  pack=43.2 C  mode=Nominal
+[PASS] initial speed 90 km/h
+[PASS] Tier-0 independently intervenes
+[PASS] emergency authority retained
+[PASS] obstacle gap changes physically
+[PASS] degraded mode observed
+[PASS] confidence gate observed
+[PASS] no collision in this specific run
+Metrics: {'min_distance_m': 10.266780806231184, 'min_ttc_s': 2.3245578298084335, 'min_margin_m': 5.336954354637442, 'peak_battery_temp_c': 44.0, 'collision': False, 'stop_request_ms': 40, 'stopping_time_s': 6.657, 'stop_completed': True, 'minimum_margin_target_m': 15.0, 'minimum_margin_breached': True, 'minimum_clearance_below_15m': True}
+SCENARIO B — Urban traffic and rerouting, 38 km/h
+
+[      T+0 ms] STEP 1  Cruise
+Nominal urban drive
+              LIVE cabin.advisory#1 0/400ms | limits.envelope#1 0/20ms | plan.proposal#1 0/200ms | safety.decision#1 0/20ms | world.state#1 0/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+              CLAMP v: nav=38.0 safety=inf thermal=inf mode=inf gate=inf -> 38.0 km/h | p: demand=4.0 limit=120.0 -> 4.0 kW
+              STATE v=38.0 km/h  margin=inf m (min 15)  P=4.4 kW (limit 120)  regen=0.0 kW  pack=44.0 C  mode=Nominal
+
+[     T+40 ms] STEP 2  Crowded scene
+Pedestrians waiting at crosswalk, cyclist and V2X notice
+              LIVE cabin.advisory#1 40/400ms | limits.envelope#5 0/20ms | plan.proposal#1 40/200ms | safety.decision#5 0/20ms | world.state#2 7/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+              CLAMP v: nav=38.0 safety=inf thermal=inf mode=inf gate=inf -> 38.0 km/h | p: demand=4.0 limit=120.0 -> 4.0 kW
+              STATE v=38.0 km/h  margin=inf m (min 15)  P=4.4 kW (limit 120)  regen=0.0 kW  pack=44.0 C  mode=Nominal
+
+[    T+110 ms] STEP 3  Rear gap
+Lane change is subject to actual safety approval
+              LIVE cabin.advisory#1 110/400ms | limits.envelope#12 0/20ms | plan.proposal#2 10/200ms | safety.decision#12 0/20ms | world.state#4 11/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+              SAFE lane_change=deferred  (defer 1.4 s)
+              CLAMP v: nav=38.0 safety=30.0 thermal=inf mode=inf gate=inf -> 30.0 km/h | p: demand=4.0 limit=120.0 -> 4.0 kW
+              STATE v=38.0 km/h  margin=inf m (min 15)  P=3.5 kW (limit 120)  regen=1.0 kW  pack=44.0 C  mode=Nominal
+
+[    T+900 ms] STEP 4  Deceleration
+Jerk-limited braking
+              LIVE cabin.advisory#5 100/400ms | limits.envelope#91 0/20ms | plan.proposal#10 0/200ms | safety.decision#91 0/20ms | world.state#28 9/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+              SAFE lane_change=deferred  (defer 1.4 s)
+              CLAMP v: nav=38.0 safety=30.0 thermal=inf mode=inf gate=inf -> 30.0 km/h | p: demand=4.0 limit=120.0 -> 4.0 kW
+              STATE v=36.1 km/h  margin=inf m (min 15)  P=-9.8 kW (limit 120)  regen=14.0 kW  pack=44.0 C  mode=Nominal
+
+[   T+2.300 s] STEP 5  Crosswalk clear
+Pedestrians leave crossing; rear gap opens externally
+              LIVE cabin.advisory#12 100/400ms | limits.envelope#231 0/20ms | plan.proposal#24 0/200ms | safety.decision#231 0/20ms | world.state#70 23/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+              SAFE lane_change=approved 
+              CLAMP v: nav=38.0 safety=30.0 thermal=inf mode=inf gate=inf -> 30.0 km/h | p: demand=4.0 limit=120.0 -> 4.0 kW
+              STATE v=30.5 km/h  margin=inf m (min 15)  P=0.1 kW (limit 120)  regen=3.6 kW  pack=43.9 C  mode=Nominal
+
+[   T+6.500 s] STEP 6  Reroute
+Lateral maneuver is integrated
+              LIVE cabin.advisory#33 100/400ms | limits.envelope#651 0/20ms | plan.proposal#66 0/200ms | safety.decision#651 0/20ms | world.state#197 32/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+              CLAMP v: nav=36.0 safety=inf thermal=inf mode=inf gate=inf -> 36.0 km/h | p: demand=4.0 limit=120.0 -> 4.0 kW
+              STATE v=36.8 km/h  margin=inf m (min 15)  P=-2.6 kW (limit 120)  regen=6.9 kW  pack=43.7 C  mode=Nominal
+
+[   T+8.500 s] STEP 7  End of observation
+Physical lateral position and speed
+              LIVE cabin.advisory#43 100/400ms | limits.envelope#851 0/20ms | plan.proposal#86 0/200ms | safety.decision#851 0/20ms | world.state#258 19/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+              CLAMP v: nav=36.0 safety=inf thermal=inf mode=inf gate=inf -> 36.0 km/h | p: demand=4.0 limit=120.0 -> 4.0 kW
+              STATE v=36.1 km/h  margin=inf m (min 15)  P=4.2 kW (limit 120)  regen=0.0 kW  pack=43.6 C  mode=Nominal
+[PASS] crosswalk speed constrained to 30
+[PASS] lane-change deferral observed
+[PASS] regeneration is positive and respects 14 kW cap
+[PASS] leftward maneuver occurs
+[PASS] no collision or emergency veto in this run
+[PASS] nominal mode retained
+Metrics: {'min_distance_m': None, 'min_ttc_s': None, 'min_margin_m': None, 'peak_battery_temp_c': 44.0, 'collision': False, 'stop_request_ms': None, 'stopping_time_s': None, 'stop_completed': False, 'minimum_margin_target_m': 15.0, 'minimum_margin_breached': None, 'minimum_clearance_below_15m': None}
+SCENARIO C — Battery thermal spike, 120 km/h
+
+[      T+0 ms] STEP 1  Cruise
+Initial pack temperature 44 C
+              LIVE cabin.advisory#1 0/400ms | limits.envelope#1 0/20ms | plan.proposal#1 0/200ms | safety.decision#1 0/20ms | world.state#1 0/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+              CLAMP v: nav=120.0 safety=inf thermal=inf mode=inf gate=inf -> 120.0 km/h | p: demand=38.0 limit=120.0 -> 38.0 kW
+              STATE v=120.0 km/h  margin=inf m (min 15)  P=38.0 kW (limit 120)  regen=0.0 kW  pack=44.0 C  mode=Nominal
+
+[      T+1 ms] STEP 2  Thermal spike
+Pack sensor step and degraded cooling
+              LIVE cabin.advisory#1 1/400ms | limits.envelope#1 1/20ms | plan.proposal#1 1/200ms | safety.decision#1 1/20ms | world.state#1 1/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+              CLAMP v: nav=120.0 safety=inf thermal=inf mode=inf gate=inf -> 120.0 km/h | p: demand=38.0 limit=120.0 -> 38.0 kW
+              STATE v=120.0 km/h  margin=inf m (min 15)  P=38.0 kW (limit 120)  regen=0.0 kW  pack=46.6 C  mode=Nominal
+
+[     T+60 ms] STEP 3  Slower lead
+Moving lead vehicle appears
+              LIVE cabin.advisory#1 60/400ms | limits.envelope#7 0/20ms | plan.proposal#1 60/200ms | safety.decision#7 0/20ms | world.state#2 27/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+              CLAMP v: nav=120.0 safety=inf thermal=100.0 mode=inf gate=inf -> 100.0 km/h | p: demand=38.0 limit=48.0 -> 38.0 kW
+              STATE v=120.0 km/h  margin=inf m (min 15)  P=37.2 kW (limit 48)  regen=0.8 kW  pack=46.6 C  mode=Nominal
+
+[    T+200 ms] STEP 4  Derate
+Observe periodic thermal and arbitration decisions
+              LIVE cabin.advisory#2 0/400ms | limits.envelope#21 0/20ms | plan.proposal#3 0/200ms | safety.decision#21 0/20ms | world.state#7 2/66ms
+              RULE R1 'Physical envelope is a hard limit'  (applied: R1, R3, R4)
+                   - power clipped 95 -> 48 kW
+                   - cabin request {'v_kmh': 90.0, 'why': 'smoother ride'} ignored (advisory)
+              SAFE lane_change=approved 
+              CLAMP v: nav=120.0 safety=inf thermal=100.0 mode=inf gate=inf -> 100.0 km/h | p: demand=95.0 limit=48.0 -> 48.0 kW
+              STATE v=119.9 km/h  margin=inf m (min 15)  P=26.9 kW (limit 48)  regen=11.1 kW  pack=46.6 C  mode=Nominal
+
+[   T+7.500 s] STEP 5  Thermal plan
+Observe persistent cap and rest-area plan
+              LIVE cabin.advisory#38 100/400ms | limits.envelope#751 0/20ms | plan.proposal#76 0/200ms | safety.decision#751 0/20ms | world.state#228 9/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3, R4)
+                   - cabin request {'v_kmh': 90.0, 'why': 'smoother ride'} ignored (advisory)
+              SAFE lane_change=approved 
+              CLAMP v: nav=100.0 safety=inf thermal=100.0 mode=inf gate=inf -> 100.0 km/h | p: demand=24.0 limit=48.0 -> 24.0 kW
+              STATE v=100.3 km/h  margin=inf m (min 15)  P=15.6 kW (limit 48)  regen=7.3 kW  pack=46.1 C  mode=Nominal
+
+[  T+90.000 s] STEP 6  Cooling
+End of 90 s observation
+              LIVE cabin.advisory#451 0/400ms | limits.envelope#9001 0/20ms | plan.proposal#901 0/200ms | safety.decision#9001 0/20ms | world.state#2728 9/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3, R4)
+                   - cabin request {'v_kmh': 90.0, 'why': 'smoother ride'} ignored (advisory)
+              SAFE lane_change=approved 
+              CLAMP v: nav=100.0 safety=inf thermal=100.0 mode=inf gate=inf -> 100.0 km/h | p: demand=24.0 limit=48.0 -> 24.0 kW
+              STATE v=100.1 km/h  margin=inf m (min 15)  P=22.9 kW (limit 48)  regen=0.0 kW  pack=43.3 C  mode=Nominal
+[PASS] thermal power cap reached
+[PASS] R1 clipping observed
+[PASS] all commanded powers within caps
+[PASS] thermal speed cap enforced
+[PASS] pack cools below thermal spike peak
+[PASS] R4 comfort preference ignored
+[PASS] no collision in this specific run
+Metrics: {'min_distance_m': 181.02812682261475, 'min_ttc_s': 37.46308494260692, 'min_margin_m': 46.14708718718228, 'peak_battery_temp_c': 46.60172198371004, 'collision': False, 'stop_request_ms': None, 'stopping_time_s': None, 'stop_completed': False, 'minimum_margin_target_m': 15.0, 'minimum_margin_breached': False, 'minimum_clearance_below_15m': False}
+FAULT TEST — Navigation heartbeat loss and late message
+
+[      T+0 ms] STEP 1  Boot
+All agents publish
+              LIVE cabin.advisory#1 0/400ms | limits.envelope#1 0/20ms | plan.proposal#1 0/200ms | safety.decision#1 0/20ms | world.state#1 0/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+              CLAMP v: nav=90.0 safety=inf thermal=inf mode=inf gate=inf -> 90.0 km/h | p: demand=19.0 limit=120.0 -> 19.0 kW
+              STATE v=90.0 km/h  margin=inf m (min 15)  P=18.7 kW (limit 120)  regen=0.0 kW  pack=44.0 C  mode=Nominal
+
+[     T+10 ms] STEP 2  Navigation failure
+NAV stops
+              LIVE cabin.advisory#1 10/400ms | limits.envelope#2 0/20ms | plan.proposal#1 10/200ms | safety.decision#2 0/20ms | world.state#1 10/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+              CLAMP v: nav=90.0 safety=inf thermal=inf mode=inf gate=inf -> 90.0 km/h | p: demand=19.0 limit=120.0 -> 19.0 kW
+              STATE v=90.0 km/h  margin=inf m (min 15)  P=18.7 kW (limit 120)  regen=0.0 kW  pack=44.0 C  mode=Nominal
+[    T+201 ms] TTL DROP plan.proposal #1 from NAV: age 201 ms > ttl 200 ms (on expiry)
+
+[    T+210 ms] STEP 3  TTL expiration
+No new navigation proposal
+              LIVE cabin.advisory#2 10/400ms | limits.envelope#22 0/20ms | safety.decision#22 0/20ms | world.state#7 12/66ms
+              RULE R3 'Lowest speed wins'  (applied: R3)
+                   - stale plan: hold validated path
+              CLAMP v: nav=90.0 safety=inf thermal=inf mode=inf gate=inf -> 90.0 km/h | p: demand=19.0 limit=120.0 -> 19.0 kW
+              STATE v=90.0 km/h  margin=inf m (min 15)  P=18.7 kW (limit 120)  regen=0.0 kW  pack=44.0 C  mode=Nominal
+
+[    T+300 ms] STEP 4  Heartbeat timeout
+Three missed navigation heartbeats
+[    T+300 ms] MODE Nominal -> Degraded  (Navigation timeout (3 missed heartbeats): hold last path)
+              LIVE cabin.advisory#2 100/400ms | limits.envelope#31 0/20ms | safety.decision#31 0/20ms | world.state#10 3/66ms
+              RULE R5 'Silence is a fault'  (applied: R5, R3)
+                   - silent agent(s): NAV
+                   - stale plan: hold validated path
+              CLAMP v: nav=90.0 safety=inf thermal=inf mode=inf gate=inf -> 90.0 km/h | p: demand=19.0 limit=120.0 -> 19.0 kW
+              STATE v=90.0 km/h  margin=inf m (min 15)  P=18.7 kW (limit 120)  regen=0.0 kW  pack=44.0 C  mode=Degraded
+
+[   T+1.000 s] STEP 5  Late packet
+Expired packet injected
+[   T+1.000 s] TTL DROP world.state #32 from PER: age 100 ms > ttl 66 ms (on delivery)
+              LIVE cabin.advisory#6 0/400ms | limits.envelope#101 0/20ms | safety.decision#101 0/20ms | world.state#31 10/66ms
+              RULE R5 'Silence is a fault'  (applied: R5, R3)
+                   - silent agent(s): NAV
+                   - stale plan: hold validated path
+              CLAMP v: nav=90.0 safety=inf thermal=inf mode=inf gate=inf -> 90.0 km/h | p: demand=19.0 limit=120.0 -> 19.0 kW
+              STATE v=90.0 km/h  margin=inf m (min 15)  P=18.7 kW (limit 120)  regen=0.0 kW  pack=44.0 C  mode=Degraded
+
+[   T+2.300 s] STEP 6  Hold expires
+Minimal-risk stop request
+[   T+2.300 s] MODE Degraded -> Minimal-risk maneuver  (Navigation hold expired: decelerate to shoulder)
+              LIVE cabin.advisory#12 100/400ms | limits.envelope#231 0/20ms | safety.decision#231 0/20ms | world.state#71 23/66ms
+              RULE R5 'Silence is a fault'  (applied: R5, R3)
+                   - silent agent(s): NAV
+                   - stale plan: hold validated path
+              CLAMP v: nav=90.0 safety=inf thermal=inf mode=0.0 gate=inf -> 0.0 km/h | p: demand=19.0 limit=120.0 -> 19.0 kW | propulsion request suppressed for stop
+              STATE v=90.0 km/h  margin=inf m (min 15)  P=18.7 kW (limit 120)  regen=0.0 kW  pack=43.9 C  mode=Minimal-risk maneuver
+
+[  T+18.000 s] STEP 7  End of observation
+Actual stop outcome
+              LIVE cabin.advisory#91 0/400ms | limits.envelope#1801 0/20ms | safety.decision#1801 0/20ms | world.state#547 15/66ms
+              RULE R5 'Silence is a fault'  (applied: R5, R3)
+                   - silent agent(s): NAV
+                   - stale plan: hold validated path
+              CLAMP v: nav=90.0 safety=inf thermal=inf mode=0.0 gate=inf -> 0.0 km/h | p: demand=19.0 limit=120.0 -> 19.0 kW | propulsion request suppressed for stop
+              STATE v=0.0 km/h  margin=inf m (min 15)  P=2.0 kW (limit 120)  regen=0.0 kW  pack=43.1 C  mode=Minimal-risk maneuver
+[PASS] stale navigation and late perception packet rejected
+[PASS] navigation heartbeat timeout at 300 ms
+[PASS] minimal-risk mode at 2300 ms
+[PASS] controlled stop completed
+Metrics: {'min_distance_m': None, 'min_ttc_s': None, 'min_margin_m': None, 'peak_battery_temp_c': 44.0, 'collision': False, 'stop_request_ms': 2300, 'stopping_time_s': 13.141, 'stop_completed': True, 'minimum_margin_target_m': 15.0, 'minimum_margin_breached': None, 'minimum_clearance_below_15m': None}
+RESULT: 24/24 checks passed

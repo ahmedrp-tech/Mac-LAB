@@ -1,0 +1,5 @@
+Chrome 159.0.8154.58; renderer=WebGL · 3D; scene clock=1.70 s; canvas={'x': 307, 'y': 317.234375, 'width': 816, 'height': 388}
+Chase, top and cockpit drawn; alternate camera canvas captures differ from chase
+Navigation accessibility names at 1440 and 390 px: '- navigation "Main navigation":\n  - link "◈ Simulation lab":\n    - /url: /lab' / '- navigation "Main navigation":\n  - link "◈":\n    - /url: /lab'
+Fault receipt after switching from paused A to new CUSTOM: before='Accepted · 1.710s · fault-1' after='Accepted · 1.710s · fault-1'
+No uncaught page errors

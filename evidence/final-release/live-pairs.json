@@ -1,0 +1,86 @@
+{
+  "TRAFFIC": {
+    "arbitrated": {
+      "collision": false,
+      "min_distance_m": 27.792151106322645,
+      "min_margin_m": -23.77000720997144,
+      "stopping_time_s": null
+    },
+    "baseline": {
+      "collision": false,
+      "min_distance_m": 25.016220400316666,
+      "min_margin_m": -24.407456378104428,
+      "stopping_time_s": null
+    }
+  },
+  "B": {
+    "arbitrated": {
+      "collision": false,
+      "min_distance_m": 16.63173654555553,
+      "min_margin_m": 15.419080855465317,
+      "stopping_time_s": 2.618
+    },
+    "baseline": {
+      "collision": false,
+      "min_distance_m": 10.763370625806077,
+      "min_margin_m": 6.543511660122296,
+      "stopping_time_s": null
+    }
+  },
+  "C": {
+    "arbitrated": {
+      "collision": false,
+      "min_distance_m": 104.0583278764983,
+      "min_margin_m": -37.32576063764638,
+      "stopping_time_s": null
+    },
+    "baseline": {
+      "collision": false,
+      "min_distance_m": 104.64809837650002,
+      "min_margin_m": -32.683729233751336,
+      "stopping_time_s": null
+    }
+  },
+  "F": {
+    "arbitrated": {
+      "collision": false,
+      "min_distance_m": null,
+      "min_margin_m": null,
+      "stopping_time_s": 13.141
+    },
+    "baseline": {
+      "collision": false,
+      "min_distance_m": null,
+      "min_margin_m": null,
+      "stopping_time_s": null
+    }
+  },
+  "CUSTOM": {
+    "arbitrated": {
+      "collision": true,
+      "min_distance_m": 0.0,
+      "min_margin_m": -55.27360015789469,
+      "stopping_time_s": null
+    },
+    "baseline": {
+      "collision": true,
+      "min_distance_m": 0.0,
+      "min_margin_m": -78.55359015504209,
+      "stopping_time_s": null
+    }
+  },
+  "A": {
+    "arbitrated": {
+      "collision": false,
+      "min_distance_m": 10.266780806231184,
+      "min_margin_m": 5.336954354637442,
+      "stopping_time_s": 6.657
+    },
+    "baseline": {
+      "collision": true,
+      "min_distance_m": 0.0,
+      "min_margin_m": -45.381620666576545,
+      "stopping_time_s": null
+    }
+  }
+}

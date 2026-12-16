@@ -1,0 +1,17 @@
+{
+  "name": "mac-simulation-frontend",
+  "private": true,
+  "version": "0.4.0",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test tests/*.test.cjs"
+  },
+  "devDependencies": {
+    "@types/three": "0.160.0",
+    "typescript": "5.8.3"
+  },
+  "dependencies": {
+    "three": "0.160.1"
+  }
+}

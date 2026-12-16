@@ -1,0 +1,9 @@
+Python 3.13.5
+----------------------------------------------------------------------
+Ran 32 tests in 1.372s
+
+OK
+Original gap after 1s: 15.0 m; veto: False
+Original backward heartbeat accepted: True
+DYN failure: R5 speed_cmd 60.0 fallback_decel 0.0
+CAB failure: R5 speed_cmd 72.0 fallback_decel 0.0

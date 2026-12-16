@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "config": {
+    "scenario": "A",
+    "seed": 42,
+    "duration_ms": null,
+    "speed_kmh": null,
+    "mu": null,
+    "rain": null,
+    "visibility_m": null,
+    "delay_ms": 0,
+    "jitter_ms": 0,
+    "compare_baseline": true,
+    "faults": []
+  },
+  "duration_ms": 16000,
+  "elapsed_ms": 16000,
+  "complete": true,
+  "arbitrated": {
+    "controller": "arbitrated",
+    "metrics": {
+      "min_distance_m": 10.266780806231184,
+      "min_ttc_s": 2.3245578298084335,
+      "min_margin_m": 5.336954354637442,
+      "peak_battery_temp_c": 44.0,
+      "collision": false,
+      "stop_request_ms": 40,
+      "stopping_time_s": 6.657,
+      "stop_completed": true,
+      "minimum_margin_target_m": 15.0,
+      "minimum_margin_breached": true,
+      "minimum_clearance_below_15m": true
+    },
+    "timing": {
+      "bus_delivery_simulated": {
+        "count": 3931,
+        "p99_ms": 0,
+        "max_ms": 0,
+        "jitter_p99_ms": 0
+      },
+      "perception_to_command_simulated": {
+        "count": 485,
+        "p99_ms": 9,
+        "max_ms": 9,
+        "jitter_p99_ms": 7
+      },
+      "compute_wall_clock_by_stage": {
+        "PER": {
+          "count": 485,
+          "p99_ms": 0.170017,
+          "max_ms": 0.805597,
+          "jitter_p99_ms": 0.159461
+        },
+        "NAV": {
+          "count": 161,
+          "p99_ms": 0.147773,
+          "max_ms": 0.225481,
+          "jitter_p99_ms": 0.179622
+        },
+        "SAF": {
+          "count": 1601,
+          "p99_ms": 0.124648,
+          "max_ms": 3.273925,
+          "jitter_p99_ms": 0.10111200000000001
+        },
+        "DYN": {
+          "count": 1601,
+          "p99_ms": 0.090657,
+          "max_ms": 3.372825,
+          "jitter_p99_ms": 0.088984
+        },
+        "CAB": {
+          "count": 81,
+          "p99_ms": 0.137177,
+          "max_ms": 0.137177,
+          "jitter_p99_ms": 0.120762
+        },
+        "arbitration": {
+          "count": 1601,
+          "p99_ms": 0.104368,
+          "max_ms": 0.518443,
+          "jitter_p99_ms": 0.100982
+        },
+        "engine_tick": {
+          "count": 16001,
+          "p99_ms": 0.257469,
+          "max_ms": 72.566889,
+          "jitter_p99_ms": 0.283889
+        }
+      },
+      "budget_ms": 50.0,
+      "bus_p99_within_budget": true,
+      "observed_reaction_p99_within_budget": true,
+      "perception_messages_published": 485,
+      "perception_messages_observed_in_command": 485
+    },
+    "ttl_drops": 2,
+    "bus_drops": 2,
+    "frames": 1601,
+    "final_mode": "NOMINAL",
+    "transitions": [
+      {
+        "t_ms": 1,
+        "from": "NOMINAL",
+        "to": "DEGRADED",
+        "reason": "camera confidence < 0.5 (re-weight, cap -20%)"
+      },
+      {
+        "t_ms": 8599,
+        "from": "DEGRADED",
+        "to": "NOMINAL",
+        "reason": "faults clear for 5 s"
+      }
+    ]
+  },
+  "baseline": {
+    "controller": "baseline",
+    "metrics": {
+      "min_distance_m": 47.124997153743905,
+      "min_ttc_s": 1.884999886149756,
+      "min_margin_m": -40.11184495151926,
+      "peak_battery_temp_c": 44.0,
+      "collision": false,
+      "stop_request_ms": null,
+      "stopping_time_s": null,
+      "stop_completed": false,
+      "minimum_margin_target_m": 15.0,
+      "minimum_margin_breached": true,
+      "minimum_clearance_below_15m": false
+    },
+    "timing": {
+      "bus_delivery_simulated": {
+        "count": 2329,
+        "p99_ms": 0,
+        "max_ms": 0,
+        "jitter_p99_ms": 0
+      },
+      "perception_to_command_simulated": {
+        "count": 0,
+        "p99_ms": null,
+        "max_ms": null,
+        "jitter_p99_ms": null
+      },
+      "compute_wall_clock_by_stage": {
+        "PER": {
+          "count": 485,
+          "p99_ms": 0.144448,
+          "max_ms": 0.356779,
+          "jitter_p99_ms": 0.144518
+        },
+        "NAV": {
+          "count": 161,
+          "p99_ms": 0.120232,
+          "max_ms": 1.814461,
+          "jitter_p99_ms": 1.7933990000000002
+        },
+        "DYN": {
+          "count": 1601,
+          "p99_ms": 0.088383,
+          "max_ms": 1.957536,
+          "jitter_p99_ms": 0.087672
+        },
+        "CAB": {
+          "count": 81,
+          "p99_ms": 0.11294,
+          "max_ms": 0.11294,
+          "jitter_p99_ms": 0.097407
+        },
+        "baseline_control": {
+          "count": 1601,
+          "p99_ms": 0.029555,
+          "max_ms": 0.146771,
+          "jitter_p99_ms": 0.027031
+        },
+        "engine_tick": {
+          "count": 16001,
+          "p99_ms": 0.164589,
+          "max_ms": 2.159341,
+          "jitter_p99_ms": 0.19181900000000002
+        }
+      },
+      "budget_ms": 50.0,
+      "bus_p99_within_budget": true,
+      "observed_reaction_p99_within_budget": null,
+      "perception_messages_published": 485,
+      "perception_messages_observed_in_command": 0
+    },
+    "ttl_drops": 0,
+    "bus_drops": 0,
+    "frames": 1601,
+    "final_mode": null,
+    "transitions": []
+  },
+  "delta_arbitrated_minus_baseline": {
+    "min_distance_m": -36.85821634751272,
+    "min_ttc_s": 0.4395579436586774,
+    "stopping_time_s": null,
+    "peak_battery_temp_c": 0.0,
+    "min_margin_m": 45.4487993061567
+  },
+  "events": [
+    {
+      "t_ms": 0,
+      "source": "preset",
+      "title": "Cruise",
+      "description": "Initial conditions"
+    },
+    {
+      "t_ms": 1,
+      "source": "preset",
+      "title": "Rain spike",
+      "description": "Single camera degradation"
+    },
+    {
+      "t_ms": 32,
+      "source": "preset",
+      "title": "Object appears",
+      "description": "Stationary obstacle introduced at 95 m"
+    },
+    {
+      "t_ms": 120,
+      "source": "preset",
+      "title": "Hazard response",
+      "description": "Periodic agents have run"
+    },
+    {
+      "t_ms": 3600,
+      "source": "preset",
+      "title": "Classification",
+      "description": "Camera recovers; same physical obstacle"
+    },
+    {
+      "t_ms": 8700,
+      "source": "preset",
+      "title": "Recovery window",
+      "description": "Actual physics and fault recovery"
+    },
+    {
+      "t_ms": 16000,
+      "source": "preset",
+      "title": "End of observation",
+      "description": "No forced target values"
+    }
+  ],
+  "fault_schedule": []
+}

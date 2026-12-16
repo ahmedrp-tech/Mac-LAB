@@ -1,0 +1,3 @@
+Chrome 159.0.8154.58; renderer=Three.js � 3D; scene clock=1.60 s; canvas={'x': 307, 'y': 317.234375, 'width': 816, 'height': 388}
+Chase, top and cockpit drawn; alternate camera canvas captures differ from chase
+No uncaught page errors

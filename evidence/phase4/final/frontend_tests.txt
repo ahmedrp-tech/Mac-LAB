@@ -1,0 +1,104 @@
+
+> mac-simulation-frontend@0.3.0 test
+> tsc --module commonjs --moduleResolution node --outDir .test-build --noEmit false && node --test tests/*.test.cjs
+
+TAP version 13
+# Subtest: consume a real server frame, suppress duplicates and reset generation
+ok 1 - consume a real server frame, suppress duplicates and reset generation
+  ---
+  duration_ms: 0.899489
+  type: 'test'
+  ...
+# Subtest: gaps are not silently accepted
+ok 2 - gaps are not silently accepted
+  ---
+  duration_ms: 0.409218
+  type: 'test'
+  ...
+# Subtest: store subscriptions expose incremental server state
+ok 3 - store subscriptions expose incremental server state
+  ---
+  duration_ms: 0.202986
+  type: 'test'
+  ...
+# Subtest: 3D adapter uses actual position and sensor values
+ok 4 - 3D adapter uses actual position and sensor values
+  ---
+  duration_ms: 0.347235
+  type: 'test'
+  ...
+# Subtest: chart adapter preserves missing readings and actual power cap
+ok 5 - chart adapter preserves missing readings and actual power cap
+  ---
+  duration_ms: 1.087382
+  type: 'test'
+  ...
+# Subtest: late packet and end from old stream cannot affect newly attached run
+ok 6 - late packet and end from old stream cannot affect newly attached run
+  ---
+  duration_ms: 1.828982
+  type: 'test'
+  ...
+# Subtest: gap closes source and manual reconnect uses last applied cursor
+ok 7 - gap closes source and manual reconnect uses last applied cursor
+  ---
+  duration_ms: 1.579195
+  type: 'test'
+  ...
+# Subtest: pending attach cannot open stream after page disposal
+ok 8 - pending attach cannot open stream after page disposal
+  ---
+  duration_ms: 0.315156
+  type: 'test'
+  ...
+# Subtest: scene geometry is finite, valid triangles and lines for all three cameras
+ok 9 - scene geometry is finite, valid triangles and lines for all three cameras
+  ---
+  duration_ms: 13.715962
+  type: 'test'
+  ...
+# Subtest: camera mode and actual lateral position move view; cockpit omits ego mesh
+ok 10 - camera mode and actual lateral position move view; cockpit omits ego mesh
+  ---
+  duration_ms: 3.671665
+  type: 'test'
+  ...
+# Subtest: wheel phase, road movement and brake signals change with actual frame data
+ok 11 - wheel phase, road movement and brake signals change with actual frame data
+  ---
+  duration_ms: 2.079971
+  type: 'test'
+  ...
+# Subtest: zero sensor health removes sensor cone lines; rain adds cosmetic lines
+ok 12 - zero sensor health removes sensor cone lines; rain adds cosmetic lines
+  ---
+  duration_ms: 3.887239
+  type: 'test'
+  ...
+# Subtest: real obstacle position changes geometry, empty list removes obstacle mesh
+ok 13 - real obstacle position changes geometry, empty list removes obstacle mesh
+  ---
+  duration_ms: 5.9009
+  type: 'test'
+  ...
+# Subtest: four real SVG charts with baseline overlay; null readings not coerced to zero
+ok 14 - four real SVG charts with baseline overlay; null readings not coerced to zero
+  ---
+  duration_ms: 1.029745
+  type: 'test'
+  ...
+# Subtest: HTML output escapes untrusted values and formatting preserves null
+ok 15 - HTML output escapes untrusted values and formatting preserves null
+  ---
+  duration_ms: 0.359673
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 87.110841

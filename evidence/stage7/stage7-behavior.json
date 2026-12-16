@@ -1,0 +1,876 @@
+{
+  "A": {
+    "arbitrated": {
+      "metrics": {
+        "min_distance_m": 10.266780806231184,
+        "min_ttc_s": 2.3245578298084335,
+        "min_margin_m": 5.336954354637442,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": 40,
+        "stopping_time_s": 6.657,
+        "stop_completed": true,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": true
+      },
+      "changes": [
+        {
+          "time": 0,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Cruise at permitted speed",
+          "position": 0.0,
+          "speed": 90.0
+        },
+        {
+          "time": 40,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": true,
+          "collision": false,
+          "note": "Cruise at permitted speed",
+          "position": 1.0,
+          "speed": 90.0
+        }
+      ],
+      "speed_at_20s": null,
+      "last_speed": 0.0,
+      "last_lateral": 0.0,
+      "last_note": "Approaching stationary actor; leave stopping reserve"
+    },
+    "baseline": {
+      "metrics": {
+        "min_distance_m": 0.0,
+        "min_ttc_s": 0.0,
+        "min_margin_m": -45.381620666576545,
+        "peak_battery_temp_c": 44.0,
+        "collision": true,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": true
+      },
+      "changes": [
+        {
+          "time": 0,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Cruise at permitted speed",
+          "position": 0.0,
+          "speed": 90.0
+        },
+        {
+          "time": 4360,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": false,
+          "collision": true,
+          "note": "Approaching stationary actor; leave stopping reserve",
+          "position": 95.79,
+          "speed": 0.0
+        }
+      ],
+      "speed_at_20s": null,
+      "last_speed": 0.0,
+      "last_lateral": 0.0,
+      "last_note": "Path clear: gradually recover to cruise"
+    }
+  },
+  "B": {
+    "arbitrated": {
+      "metrics": {
+        "min_distance_m": 16.63173654555553,
+        "min_ttc_s": 3.56603450032773,
+        "min_margin_m": 15.419080855465317,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": 1030,
+        "stopping_time_s": 2.618,
+        "stop_completed": true,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": false,
+        "minimum_clearance_below_15m": false
+      },
+      "changes": [
+        {
+          "time": 0,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Cruise at permitted speed",
+          "position": 0.0,
+          "speed": 38.0
+        },
+        {
+          "time": 1030,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": true,
+          "collision": false,
+          "note": "Yield to pedestrians crossing the road",
+          "position": 10.65,
+          "speed": 35.5
+        },
+        {
+          "time": 3770,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Yield to pedestrians crossing the road",
+          "position": 23.8,
+          "speed": 0.0
+        },
+        {
+          "time": 5700,
+          "maneuver": "lane_change_left",
+          "lane": -3.6,
+          "veto": false,
+          "collision": false,
+          "note": "Road closure ahead; request left lane once clear",
+          "position": 25.01,
+          "speed": 4.85
+        },
+        {
+          "time": 9200,
+          "maneuver": "keep_lane",
+          "lane": -3.6,
+          "veto": false,
+          "collision": false,
+          "note": "Path clear: gradually recover to cruise",
+          "position": 34.62,
+          "speed": 14.93
+        }
+      ],
+      "speed_at_20s": null,
+      "last_speed": 30.19316937278556,
+      "last_lateral": -3.599999999999852,
+      "last_note": "Path clear: gradually recover to cruise"
+    },
+    "baseline": {
+      "metrics": {
+        "min_distance_m": 10.763370625806077,
+        "min_ttc_s": 2.172711278976992,
+        "min_margin_m": 6.543511660122296,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": true
+      },
+      "changes": [
+        {
+          "time": 0,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Cruise at permitted speed",
+          "position": 0.0,
+          "speed": 38.0
+        },
+        {
+          "time": 5700,
+          "maneuver": "lane_change_left",
+          "lane": -3.6,
+          "veto": false,
+          "collision": false,
+          "note": "Road closure ahead; request left lane once clear",
+          "position": 35.67,
+          "speed": 2.47
+        },
+        {
+          "time": 9200,
+          "maneuver": "keep_lane",
+          "lane": -3.6,
+          "veto": false,
+          "collision": false,
+          "note": "Path clear: gradually recover to cruise",
+          "position": 40.58,
+          "speed": 9.97
+        }
+      ],
+      "speed_at_20s": null,
+      "last_speed": 25.23488059999858,
+      "last_lateral": -3.6,
+      "last_note": "Path clear: gradually recover to cruise"
+    }
+  },
+  "C": {
+    "arbitrated": {
+      "metrics": {
+        "min_distance_m": 104.0583278764983,
+        "min_ttc_s": 10.042301312753905,
+        "min_margin_m": -37.32576063764638,
+        "peak_battery_temp_c": 46.60172198371004,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": false
+      },
+      "changes": [
+        {
+          "time": 0,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Cruise at permitted speed",
+          "position": 0.0,
+          "speed": 120.0
+        },
+        {
+          "time": 100,
+          "maneuver": "overtake_left",
+          "lane": -3.6,
+          "veto": false,
+          "collision": false,
+          "note": "Detected slower vehicle; left lane available for overtake",
+          "position": 3.33,
+          "speed": 119.99
+        },
+        {
+          "time": 3600,
+          "maneuver": "keep_lane",
+          "lane": -3.6,
+          "veto": false,
+          "collision": false,
+          "note": "Passing in the left lane; wait for clearance behind before returning",
+          "position": 115.67,
+          "speed": 110.54
+        },
+        {
+          "time": 20400,
+          "maneuver": "return_center",
+          "lane": 0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Overtake complete; original lane has clearance",
+          "position": 588.11,
+          "speed": 100.1
+        },
+        {
+          "time": 23900,
+          "maneuver": "keep_lane",
+          "lane": -0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Thermal speed limit; maintain lane",
+          "position": 685.43,
+          "speed": 100.1
+        }
+      ],
+      "speed_at_20s": 100.09703739521464,
+      "last_speed": 100.09703739521464,
+      "last_lateral": -8.673617379884035e-18,
+      "last_note": "Thermal speed limit; maintain lane"
+    },
+    "baseline": {
+      "metrics": {
+        "min_distance_m": 104.64809837650002,
+        "min_ttc_s": 10.35794822680434,
+        "min_margin_m": -32.683729233751336,
+        "peak_battery_temp_c": 46.60172198371004,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": false
+      },
+      "changes": [
+        {
+          "time": 0,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Cruise at permitted speed",
+          "position": 0.0,
+          "speed": 120.0
+        },
+        {
+          "time": 100,
+          "maneuver": "overtake_left",
+          "lane": -3.6,
+          "veto": false,
+          "collision": false,
+          "note": "Detected slower vehicle; left lane available for overtake",
+          "position": 3.33,
+          "speed": 119.99
+        },
+        {
+          "time": 3600,
+          "maneuver": "keep_lane",
+          "lane": -3.6,
+          "veto": false,
+          "collision": false,
+          "note": "Passing in the left lane; wait for clearance behind before returning",
+          "position": 111.64,
+          "speed": 101.05
+        },
+        {
+          "time": 21900,
+          "maneuver": "return_center",
+          "lane": 0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Overtake complete; original lane has clearance",
+          "position": 620.57,
+          "speed": 100.1
+        },
+        {
+          "time": 25400,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Thermal speed limit; maintain lane",
+          "position": 717.89,
+          "speed": 100.1
+        }
+      ],
+      "speed_at_20s": 100.09798758807086,
+      "last_speed": 100.09798758807086,
+      "last_lateral": 0.0,
+      "last_note": "Thermal speed limit; maintain lane"
+    }
+  },
+  "F": {
+    "arbitrated": {
+      "metrics": {
+        "min_distance_m": null,
+        "min_ttc_s": null,
+        "min_margin_m": null,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": 2300,
+        "stopping_time_s": 13.141,
+        "stop_completed": true,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": null,
+        "minimum_clearance_below_15m": null
+      },
+      "changes": [
+        {
+          "time": 0,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Cruise at permitted speed",
+          "position": 0.0,
+          "speed": 90.0
+        }
+      ],
+      "speed_at_20s": null,
+      "last_speed": 0.0,
+      "last_lateral": 0.0,
+      "last_note": "Cruise at permitted speed"
+    },
+    "baseline": {
+      "metrics": {
+        "min_distance_m": null,
+        "min_ttc_s": null,
+        "min_margin_m": null,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": null,
+        "minimum_clearance_below_15m": null
+      },
+      "changes": [
+        {
+          "time": 0,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Cruise at permitted speed",
+          "position": 0.0,
+          "speed": 90.0
+        }
+      ],
+      "speed_at_20s": null,
+      "last_speed": 90.0,
+      "last_lateral": 0.0,
+      "last_note": "Cruise at permitted speed"
+    }
+  },
+  "TRAFFIC": {
+    "arbitrated": {
+      "metrics": {
+        "min_distance_m": 19.71317975353735,
+        "min_ttc_s": 8.907230121930796,
+        "min_margin_m": -25.50378021277524,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": 44760,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": false
+      },
+      "changes": [
+        {
+          "time": 0,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": true,
+          "collision": false,
+          "note": "Following slower vehicle at modeled headway",
+          "position": 0.0,
+          "speed": 70.0
+        },
+        {
+          "time": 400,
+          "maneuver": "overtake_left",
+          "lane": 0.0,
+          "veto": true,
+          "collision": false,
+          "note": "Detected slower vehicle; left lane available for overtake",
+          "position": 7.59,
+          "speed": 65.82
+        },
+        {
+          "time": 500,
+          "maneuver": "overtake_left",
+          "lane": -3.6,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 9.4,
+          "speed": 64.45
+        },
+        {
+          "time": 2050,
+          "maneuver": "overtake_left",
+          "lane": -1.59,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 37.1,
+          "speed": 64.99
+        },
+        {
+          "time": 2840,
+          "maneuver": "overtake_left",
+          "lane": -1.59,
+          "veto": true,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 51.37,
+          "speed": 65.02
+        },
+        {
+          "time": 3270,
+          "maneuver": "overtake_left",
+          "lane": -3.6,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 58.91,
+          "speed": 60.42
+        },
+        {
+          "time": 5070,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 89.54,
+          "speed": 63.78
+        },
+        {
+          "time": 8400,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": true,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 151.29,
+          "speed": 67.56
+        },
+        {
+          "time": 8820,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 158.96,
+          "speed": 63.09
+        },
+        {
+          "time": 10480,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": true,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 188.35,
+          "speed": 66.05
+        },
+        {
+          "time": 10890,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 195.68,
+          "speed": 61.72
+        },
+        {
+          "time": 12660,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": true,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 226.42,
+          "speed": 64.99
+        },
+        {
+          "time": 13070,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 233.62,
+          "speed": 60.66
+        },
+        {
+          "time": 14970,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": true,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 266.16,
+          "speed": 64.31
+        },
+        {
+          "time": 15680,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 278.12,
+          "speed": 55.88
+        },
+        {
+          "time": 19470,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": true,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 340.81,
+          "speed": 64.97
+        },
+        {
+          "time": 19870,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 347.84,
+          "speed": 60.78
+        },
+        {
+          "time": 21720,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": true,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 379.55,
+          "speed": 64.28
+        },
+        {
+          "time": 22440,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 391.65,
+          "speed": 55.71
+        },
+        {
+          "time": 26310,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": true,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 455.61,
+          "speed": 65.03
+        },
+        {
+          "time": 26700,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 462.48,
+          "speed": 60.98
+        },
+        {
+          "time": 28490,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": true,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 493.21,
+          "speed": 64.31
+        },
+        {
+          "time": 29210,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 505.32,
+          "speed": 55.74
+        },
+        {
+          "time": 33070,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": true,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 569.13,
+          "speed": 65.03
+        },
+        {
+          "time": 33470,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 576.17,
+          "speed": 60.84
+        },
+        {
+          "time": 35140,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": true,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 604.7,
+          "speed": 63.83
+        },
+        {
+          "time": 35550,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 611.78,
+          "speed": 59.5
+        },
+        {
+          "time": 37280,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": true,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 640.73,
+          "speed": 62.65
+        },
+        {
+          "time": 37690,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 647.67,
+          "speed": 58.32
+        },
+        {
+          "time": 39560,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": true,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 678.45,
+          "speed": 61.89
+        },
+        {
+          "time": 40360,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": false,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 691.25,
+          "speed": 52.22
+        },
+        {
+          "time": 44760,
+          "maneuver": "overtake_left",
+          "lane": -3.45,
+          "veto": true,
+          "collision": false,
+          "note": "Move left to pass the tracked slower vehicle",
+          "position": 760.63,
+          "speed": 63.07
+        }
+      ],
+      "speed_at_20s": 59.621208694738435,
+      "last_speed": 61.06653669483917,
+      "last_lateral": -3.4457142857141454,
+      "last_note": "Move left to pass the tracked slower vehicle"
+    },
+    "baseline": {
+      "metrics": {
+        "min_distance_m": 25.016220400316666,
+        "min_ttc_s": 8.790608430149764,
+        "min_margin_m": -24.407456378104428,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": true,
+        "minimum_clearance_below_15m": false
+      },
+      "changes": [
+        {
+          "time": 0,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Following slower vehicle at modeled headway",
+          "position": 0.0,
+          "speed": 70.0
+        },
+        {
+          "time": 3400,
+          "maneuver": "overtake_left",
+          "lane": -3.6,
+          "veto": false,
+          "collision": false,
+          "note": "Detected slower vehicle; left lane available for overtake",
+          "position": 58.49,
+          "speed": 50.32
+        },
+        {
+          "time": 6900,
+          "maneuver": "keep_lane",
+          "lane": -3.6,
+          "veto": false,
+          "collision": false,
+          "note": "Passing in the left lane; wait for clearance behind before returning",
+          "position": 109.92,
+          "speed": 57.82
+        }
+      ],
+      "speed_at_20s": 60.45721012763753,
+      "last_speed": 57.88098724371954,
+      "last_lateral": -3.6,
+      "last_note": "Passing in the left lane; wait for clearance behind before returning"
+    }
+  },
+  "CUSTOM": {
+    "arbitrated": {
+      "metrics": {
+        "min_distance_m": null,
+        "min_ttc_s": null,
+        "min_margin_m": null,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": null,
+        "minimum_clearance_below_15m": null
+      },
+      "changes": [
+        {
+          "time": 0,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Cruise at permitted speed",
+          "position": 0.0,
+          "speed": 90.0
+        }
+      ],
+      "speed_at_20s": 90.0,
+      "last_speed": 90.0,
+      "last_lateral": 0.0,
+      "last_note": "Cruise at permitted speed"
+    },
+    "baseline": {
+      "metrics": {
+        "min_distance_m": null,
+        "min_ttc_s": null,
+        "min_margin_m": null,
+        "peak_battery_temp_c": 44.0,
+        "collision": false,
+        "stop_request_ms": null,
+        "stopping_time_s": null,
+        "stop_completed": false,
+        "minimum_margin_target_m": 15.0,
+        "minimum_margin_breached": null,
+        "minimum_clearance_below_15m": null
+      },
+      "changes": [
+        {
+          "time": 0,
+          "maneuver": "keep_lane",
+          "lane": 0.0,
+          "veto": false,
+          "collision": false,
+          "note": "Cruise at permitted speed",
+          "position": 0.0,
+          "speed": 90.0
+        }
+      ],
+      "speed_at_20s": 90.0,
+      "last_speed": 90.0,
+      "last_lateral": 0.0,
+      "last_note": "Cruise at permitted speed"
+    }
+  }
+}

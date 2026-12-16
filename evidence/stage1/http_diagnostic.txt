@@ -1,0 +1,18 @@
+Static fallback input: 'api\\v1\\unknown', first slash-delimited component: 'api\\v1\\unknown'
+GET /api/v1/unknown 200 text/html; charset=utf-8
+Static fallback input: 'api\\v1\\unknown', first slash-delimited component: 'api\\v1\\unknown'
+HEAD /api/v1/unknown 200 text/html; charset=utf-8
+Static fallback input: 'assets\\no-such', first slash-delimited component: 'assets\\no-such'
+GET /assets/no-such 200 text/html; charset=utf-8
+Static fallback input: 'assets\\no-such.js', first slash-delimited component: 'assets\\no-such.js'
+GET /assets/no-such.js 404 application/json
+Static fallback input: 'lab', first slash-delimited component: 'lab'
+GET /lab 200 text/html; charset=utf-8
+PASS prebuilt SPA root and direct routes
+KNOWN FAILURE: unknown API route returned 200
+PASS missing .js asset returns 404 and unauthenticated catalog returns 401
+PASS 14 ES modules, stylesheet, renderer config served with correct MIME
+PASS prepare / schedule / start / pause / resume
+PASS live SSE: 301 aligned frames per controller; live DYN fault at 130 ms applied to both
+PASS results, paginated history, both strict JSON trace downloads
+PASS reset / stop / logout; HTTP smoke complete

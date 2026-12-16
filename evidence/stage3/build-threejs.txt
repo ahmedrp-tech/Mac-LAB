@@ -1,0 +1,5 @@
+
+> mac-simulation-frontend@0.4.0 build
+> node scripts/build.mjs
+
+Built local UI. Three.js: included

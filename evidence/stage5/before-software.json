@@ -1,0 +1,247 @@
+{
+  "mode": "software",
+  "headed": false,
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "chromium": "159.0.8154.58",
+  "viewport": [
+    1536,
+    1024
+  ],
+  "scenario": "A",
+  "profiles": [
+    {
+      "profile": "low",
+      "median_fps": 4.0,
+      "fps": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "buffer": [
+        592,
+        325
+      ],
+      "draw_calls": [
+        107,
+        132,
+        133
+      ],
+      "triangles": [
+        114388,
+        152889,
+        152891
+      ],
+      "samples": [
+        {
+          "frames": 6,
+          "drawCalls": 107,
+          "triangles": 114388,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "fps": 4
+        },
+        {
+          "frames": 10,
+          "drawCalls": 107,
+          "triangles": 114388,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "fps": 4
+        },
+        {
+          "frames": 14,
+          "drawCalls": 107,
+          "triangles": 114388,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "fps": 4
+        },
+        {
+          "frames": 18,
+          "drawCalls": 133,
+          "triangles": 152891,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "fps": 4
+        },
+        {
+          "frames": 21,
+          "drawCalls": 132,
+          "triangles": 152889,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "fps": 4
+        },
+        {
+          "frames": 25,
+          "drawCalls": 132,
+          "triangles": 152889,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "fps": 4
+        }
+      ]
+    },
+    {
+      "profile": "balanced",
+      "median_fps": 2,
+      "fps": [
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "buffer": [
+        987,
+        543
+      ],
+      "draw_calls": [
+        133,
+        134,
+        227
+      ],
+      "triangles": [
+        152891,
+        152893,
+        229694
+      ],
+      "samples": [
+        {
+          "frames": 41,
+          "drawCalls": 227,
+          "triangles": 229694,
+          "width": 987,
+          "height": 543,
+          "profile": "balanced",
+          "fps": 3
+        },
+        {
+          "frames": 44,
+          "drawCalls": 227,
+          "triangles": 229694,
+          "width": 987,
+          "height": 543,
+          "profile": "balanced",
+          "fps": 3
+        },
+        {
+          "frames": 47,
+          "drawCalls": 227,
+          "triangles": 229694,
+          "width": 987,
+          "height": 543,
+          "profile": "balanced",
+          "fps": 2
+        },
+        {
+          "frames": 49,
+          "drawCalls": 134,
+          "triangles": 152893,
+          "width": 987,
+          "height": 543,
+          "profile": "balanced",
+          "fps": 2
+        },
+        {
+          "frames": 51,
+          "drawCalls": 133,
+          "triangles": 152891,
+          "width": 987,
+          "height": 543,
+          "profile": "balanced",
+          "fps": 2
+        }
+      ]
+    },
+    {
+      "profile": "high",
+      "median_fps": 2.0,
+      "fps": [
+        2,
+        2,
+        2,
+        3,
+        2,
+        2
+      ],
+      "buffer": [
+        987,
+        543
+      ],
+      "draw_calls": [
+        227,
+        279
+      ],
+      "triangles": [
+        229694,
+        306700
+      ],
+      "samples": [
+        {
+          "frames": 62,
+          "drawCalls": 227,
+          "triangles": 229694,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "fps": 2
+        },
+        {
+          "frames": 64,
+          "drawCalls": 227,
+          "triangles": 229694,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "fps": 2
+        },
+        {
+          "frames": 66,
+          "drawCalls": 227,
+          "triangles": 229694,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "fps": 2
+        },
+        {
+          "frames": 69,
+          "drawCalls": 227,
+          "triangles": 229694,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "fps": 3
+        },
+        {
+          "frames": 71,
+          "drawCalls": 227,
+          "triangles": 229694,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "fps": 2
+        },
+        {
+          "frames": 73,
+          "drawCalls": 279,
+          "triangles": 306700,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "fps": 2
+        }
+      ]
+    }
+  ]
+}

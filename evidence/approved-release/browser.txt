@@ -1,0 +1,18 @@
+PASS examiner entry, local hero artwork, and keyboard configuration disclosure
+PASS custom experiment creation
+PASS scheduled custom obstacle
+PASS start / live SSE / pause clock
+PASS injected Dynamics fault applied through engine
+PASS live instruments, real time series, event and message views, safety disclosure
+PASS Three.js · 3D / cameras / baseline telemetry / reconnect
+PASS Results button remains clickable at 1280 px
+PASS results overview / paired comparison / four recorded charts / comparison URL
+PASS JSON download, 801 frames, final t=8000 ms
+PASS paired downloads / comparison reload / reattach / generation reset
+PASS reload preserves the selected experiment and its configuration
+PASS fault receipt cleared on create, attach, both reset paths and selected run deletion
+PASS single-controller start, stop and partial results
+PASS responsive width 390px
+PASS mobile keyboard navigation, accessible link name and restored focus
+PASS logout
+PASS no browser page errors

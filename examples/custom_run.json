@@ -1,0 +1,15 @@
+{
+  "scenario": "CUSTOM",
+  "seed": 42,
+  "duration_ms": 15000,
+  "speed_kmh": 90,
+  "mu": 0.4,
+  "rain": 0.7,
+  "visibility_m": 80,
+  "compare_baseline": true,
+  "faults": [
+    {"t_ms": 1000, "fault": {"kind": "sudden_obstacle", "distance_m": 95}},
+    {"t_ms": 1200, "fault": {"kind": "kill_agent", "agent": "PER"}},
+    {"t_ms": 5000, "fault": {"kind": "restore_agent", "agent": "PER"}}
+  ]
+}

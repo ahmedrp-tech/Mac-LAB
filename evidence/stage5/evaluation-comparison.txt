@@ -1,0 +1,4 @@
+40 engine, backend, generated contract, OpenAPI and scene adapter files match Stage 2 byte for byte.
+All 14 Stage 5 paired evaluations match Stage 4 after excluding host compute timing. The CSV is byte-identical.
+Preset A arbitrated minimum clearance: 10.266781 m.
+Collision counts: 3 arbitrated, 8 baseline.

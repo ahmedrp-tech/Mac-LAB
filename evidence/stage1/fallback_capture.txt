@@ -1,0 +1,3 @@
+Chrome 159.0.8154.58; renderer=Canvas � 2D fallback; scene clock=1.54 s; canvas={'x': 307, 'y': 317.234375, 'width': 816, 'height': 388}
+2D fallback visible with WebGL disabled
+No uncaught page errors

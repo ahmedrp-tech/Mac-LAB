@@ -1,0 +1,28 @@
+
+> mac-simulation-frontend@0.4.0 test
+> tsc --module commonjs --moduleResolution node --outDir .test-build --noEmit false && node --test tests/*.test.cjs
+
+✔ consume a real server frame, suppress duplicates and reset generation (0.8137ms)
+✔ gaps are not silently accepted (0.3382ms)
+✔ store subscriptions expose incremental server state (0.1857ms)
+✔ 3D adapter uses actual position and sensor values (1.1713ms)
+✔ chart adapter preserves missing readings and actual power cap (0.3883ms)
+✔ late packet and end from old stream cannot affect newly attached run (1.7247ms)
+✔ gap closes source and manual reconnect uses last applied cursor (0.6647ms)
+✔ pending attach cannot open stream after page disposal (0.2609ms)
+✔ scene geometry is finite, valid triangles and lines for all three cameras (8.8098ms)
+✔ camera mode and actual lateral position move view; cockpit omits ego mesh (3.4817ms)
+✔ wheel phase, road movement and brake signals change with actual frame data (2.4219ms)
+✔ zero sensor health removes sensor cone lines; rain adds cosmetic lines (4.173ms)
+✔ real obstacle position changes geometry, empty list removes obstacle mesh (3.953ms)
+✔ an overtaken vehicle moves continuously through zero signed gap (3.9997ms)
+✔ four real SVG charts with baseline overlay; null readings not coerced to zero (0.8855ms)
+✔ HTML output escapes untrusted values and formatting preserves null (0.126ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 136.3913

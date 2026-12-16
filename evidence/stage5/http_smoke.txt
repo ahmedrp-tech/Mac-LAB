@@ -1,0 +1,7 @@
+PASS prebuilt SPA root and direct routes
+PASS missing API/assets do not get index fallback; session boundary
+PASS 14 ES modules, stylesheet, renderer config served with correct MIME
+PASS prepare / schedule / start / pause / resume
+PASS live SSE: 301 aligned frames per controller; live DYN fault at 140 ms applied to both
+PASS results, paginated history, both strict JSON trace downloads
+PASS reset / stop / logout; HTTP smoke complete

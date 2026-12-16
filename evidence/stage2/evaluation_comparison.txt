@@ -1,0 +1,4 @@
+14 paired cases match Stage 1 exactly after excluding wall-clock compute samples.
+Compared input configurations, fault schedules and outcomes, events, metrics, transitions, and simulated timing.
+The paired evaluation CSV is byte-identical.
+Preset A arbitrated minimum clearance: 10.266781 m (below 15 m).

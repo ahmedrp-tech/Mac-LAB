@@ -1,0 +1,6 @@
+python_tests: PASS
+scenario_checks: PASS
+contract: PASS
+frontend_tests: PASS
+
+Combined invocation was interrupted by the execution tool; remaining gates were then run individually. See final/status.json.

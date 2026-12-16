@@ -1,0 +1,9 @@
+{
+  "chrome": "159.0.8154.58",
+  "tail_light_x_initial": 1026.6,
+  "tail_light_x_later": 892.8,
+  "mobile_width": 390,
+  "reduced_motion": true,
+  "simulation_entry": true,
+  "page_errors": []
+}

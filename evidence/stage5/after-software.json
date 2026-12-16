@@ -1,0 +1,333 @@
+{
+  "mode": "software",
+  "headed": false,
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "chromium": "159.0.8154.58",
+  "viewport": [
+    1536,
+    1024
+  ],
+  "scenario": "A",
+  "profiles": [
+    {
+      "profile": "low",
+      "median_fps": 5,
+      "fps": [
+        7,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4
+      ],
+      "buffer": [
+        592,
+        325
+      ],
+      "draw_calls": [
+        96,
+        122
+      ],
+      "triangles": [
+        87006,
+        125509
+      ],
+      "samples": [
+        {
+          "frames": 9,
+          "drawCalls": 96,
+          "triangles": 87006,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "sceneTextures": 20,
+          "sceneGeometries": 68,
+          "cpuSubmissionMs": 3.53,
+          "fps": 7
+        },
+        {
+          "frames": 14,
+          "drawCalls": 96,
+          "triangles": 87006,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "sceneTextures": 20,
+          "sceneGeometries": 68,
+          "cpuSubmissionMs": 2.2,
+          "fps": 5
+        },
+        {
+          "frames": 19,
+          "drawCalls": 96,
+          "triangles": 87006,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "sceneTextures": 20,
+          "sceneGeometries": 68,
+          "cpuSubmissionMs": 2.28,
+          "fps": 5
+        },
+        {
+          "frames": 24,
+          "drawCalls": 122,
+          "triangles": 125509,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "sceneTextures": 20,
+          "sceneGeometries": 68,
+          "cpuSubmissionMs": 3.96,
+          "fps": 5
+        },
+        {
+          "frames": 28,
+          "drawCalls": 122,
+          "triangles": 125509,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "sceneTextures": 20,
+          "sceneGeometries": 68,
+          "cpuSubmissionMs": 2.78,
+          "fps": 5
+        },
+        {
+          "frames": 32,
+          "drawCalls": 122,
+          "triangles": 125509,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "sceneTextures": 20,
+          "sceneGeometries": 68,
+          "cpuSubmissionMs": 2.5,
+          "fps": 5
+        },
+        {
+          "frames": 36,
+          "drawCalls": 122,
+          "triangles": 125509,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "sceneTextures": 20,
+          "sceneGeometries": 68,
+          "cpuSubmissionMs": 3.17,
+          "fps": 4
+        }
+      ]
+    },
+    {
+      "profile": "balanced",
+      "median_fps": 3,
+      "fps": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "buffer": [
+        888,
+        488
+      ],
+      "draw_calls": [
+        187,
+        239
+      ],
+      "triangles": [
+        204038,
+        281044
+      ],
+      "samples": [
+        {
+          "frames": 49,
+          "drawCalls": 187,
+          "triangles": 204038,
+          "width": 888,
+          "height": 488,
+          "profile": "balanced",
+          "sceneTextures": 23,
+          "sceneGeometries": 70,
+          "cpuSubmissionMs": 5.6,
+          "fps": 4
+        },
+        {
+          "frames": 52,
+          "drawCalls": 187,
+          "triangles": 204038,
+          "width": 888,
+          "height": 488,
+          "profile": "balanced",
+          "sceneTextures": 23,
+          "sceneGeometries": 70,
+          "cpuSubmissionMs": 6.27,
+          "fps": 3
+        },
+        {
+          "frames": 55,
+          "drawCalls": 187,
+          "triangles": 204038,
+          "width": 888,
+          "height": 488,
+          "profile": "balanced",
+          "sceneTextures": 23,
+          "sceneGeometries": 70,
+          "cpuSubmissionMs": 5.67,
+          "fps": 3
+        },
+        {
+          "frames": 58,
+          "drawCalls": 187,
+          "triangles": 204038,
+          "width": 888,
+          "height": 488,
+          "profile": "balanced",
+          "sceneTextures": 23,
+          "sceneGeometries": 70,
+          "cpuSubmissionMs": 6.93,
+          "fps": 3
+        },
+        {
+          "frames": 61,
+          "drawCalls": 187,
+          "triangles": 204038,
+          "width": 888,
+          "height": 488,
+          "profile": "balanced",
+          "sceneTextures": 23,
+          "sceneGeometries": 70,
+          "cpuSubmissionMs": 6.57,
+          "fps": 3
+        },
+        {
+          "frames": 64,
+          "drawCalls": 239,
+          "triangles": 281044,
+          "width": 888,
+          "height": 488,
+          "profile": "balanced",
+          "sceneTextures": 23,
+          "sceneGeometries": 70,
+          "cpuSubmissionMs": 7.03,
+          "fps": 3
+        },
+        {
+          "frames": 67,
+          "drawCalls": 239,
+          "triangles": 281044,
+          "width": 888,
+          "height": 488,
+          "profile": "balanced",
+          "sceneTextures": 23,
+          "sceneGeometries": 70,
+          "cpuSubmissionMs": 6.33,
+          "fps": 3
+        }
+      ]
+    },
+    {
+      "profile": "high",
+      "median_fps": 3.0,
+      "fps": [
+        4,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "buffer": [
+        987,
+        543
+      ],
+      "draw_calls": [
+        187,
+        239
+      ],
+      "triangles": [
+        204038,
+        281044
+      ],
+      "samples": [
+        {
+          "frames": 79,
+          "drawCalls": 187,
+          "triangles": 204038,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "sceneTextures": 24,
+          "sceneGeometries": 70,
+          "cpuSubmissionMs": 6.98,
+          "fps": 4
+        },
+        {
+          "frames": 82,
+          "drawCalls": 187,
+          "triangles": 204038,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "sceneTextures": 24,
+          "sceneGeometries": 70,
+          "cpuSubmissionMs": 6.3,
+          "fps": 3
+        },
+        {
+          "frames": 85,
+          "drawCalls": 187,
+          "triangles": 204038,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "sceneTextures": 24,
+          "sceneGeometries": 70,
+          "cpuSubmissionMs": 6.53,
+          "fps": 3
+        },
+        {
+          "frames": 88,
+          "drawCalls": 187,
+          "triangles": 204038,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "sceneTextures": 24,
+          "sceneGeometries": 70,
+          "cpuSubmissionMs": 5.97,
+          "fps": 3
+        },
+        {
+          "frames": 91,
+          "drawCalls": 239,
+          "triangles": 281044,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "sceneTextures": 24,
+          "sceneGeometries": 70,
+          "cpuSubmissionMs": 6.97,
+          "fps": 3
+        },
+        {
+          "frames": 94,
+          "drawCalls": 239,
+          "triangles": 281044,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "sceneTextures": 24,
+          "sceneGeometries": 70,
+          "cpuSubmissionMs": 6.83,
+          "fps": 2
+        }
+      ]
+    }
+  ]
+}

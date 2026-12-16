@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "rootDir": "src",
+    "outDir": ".test-build",
+    "noEmit": false
+  },
+  "include": [
+    "src/app/run-controller.ts",
+    "src/simulation/geometry.ts",
+    "src/simulation/motion.ts",
+    "src/features/simulation/replay.ts",
+    "src/ui/charts.ts"
+  ]
+}

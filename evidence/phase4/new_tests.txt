@@ -1,0 +1,10 @@
+test_all_presets_paired_trace_invariants (tests.test_phase4.ReleaseAcceptance.test_all_presets_paired_trace_invariants) ... ok
+test_infeasible_obstacle_is_not_a_safe_stop (tests.test_phase4.ReleaseAcceptance.test_infeasible_obstacle_is_not_a_safe_stop) ... ok
+test_live_faults_replay_exact_physical_trace (tests.test_phase4.ReleaseAcceptance.test_live_faults_replay_exact_physical_trace) ... ok
+test_reset_generation_clears_cursors_and_live_faults (tests.test_phase4.ReleaseAcceptance.test_reset_generation_clears_cursors_and_live_faults) ... ok
+test_stream_capacity_released (tests.test_phase4.ReleaseAcceptance.test_stream_capacity_released) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 9.307s
+
+OK

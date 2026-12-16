@@ -1,0 +1,33 @@
+
+> mac-simulation-frontend@0.4.0 test
+> tsc -p tsconfig.test.json && node --test tests/*.test.cjs
+
+✔ consume a real server frame, suppress duplicates and reset generation (1.0877ms)
+✔ gaps are not silently accepted (0.5314ms)
+✔ store subscriptions expose incremental server state (0.2308ms)
+✔ 3D adapter uses actual position and sensor values (0.4399ms)
+✔ chart adapter preserves missing readings and actual power cap (0.2676ms)
+✔ late packet and end from old stream cannot affect newly attached run (2.7266ms)
+✔ gap closes source and manual reconnect uses last applied cursor (0.9685ms)
+✔ pending attach cannot open stream after page disposal (1.1035ms)
+✔ cinematic motion interpolates only between authoritative positions (1.0928ms)
+✔ camera visibility and radar degradation constrain the illustrative real-range envelopes (0.939ms)
+✔ licensed vehicle geometry preserves one continuous bumper reference (0.193ms)
+✔ recorded playback selects an existing frame and never predicts telemetry (0.9678ms)
+✔ scene geometry is finite, valid triangles and lines for all three cameras (10.0273ms)
+✔ camera mode and actual lateral position move view; cockpit omits ego mesh (4.0404ms)
+✔ wheel phase, road movement and brake signals change with actual frame data (2.37ms)
+✔ zero sensor health removes sensor cone lines; rain adds cosmetic lines (5.4897ms)
+✔ real obstacle position changes geometry, empty list removes obstacle mesh (3.5804ms)
+✔ an overtaken vehicle moves continuously through zero signed gap (3.7701ms)
+✔ four real SVG charts with baseline overlay; null readings not coerced to zero (1.3506ms)
+✔ HTML output escapes untrusted values and formatting preserves null (0.1161ms)
+✔ live telemetry charts retain the actual rolling time window (0.366ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 197.8767

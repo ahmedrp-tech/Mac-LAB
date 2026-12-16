@@ -1,0 +1,16 @@
+PASS examiner entry, local hero artwork, and keyboard configuration disclosure
+PASS custom experiment creation
+PASS scheduled custom obstacle
+PASS start / live SSE / pause clock
+PASS injected Dynamics fault applied through engine
+PASS live instruments, real time series, event and message views, safety disclosure
+PASS Three.js · 3D / cameras / baseline telemetry
+PASS results overview / paired comparison / four recorded charts / comparison URL
+PASS JSON download, 801 frames, final t=8000 ms
+PASS paired downloads / comparison reload / reattach / generation reset
+PASS fault receipt cleared on create, attach, both reset paths and selected run deletion
+PASS single-controller run and results
+PASS responsive width 390px
+PASS mobile navigation has an accessible name
+PASS logout
+PASS no browser page errors

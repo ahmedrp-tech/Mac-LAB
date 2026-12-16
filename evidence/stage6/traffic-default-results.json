@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "config": {
+    "scenario": "TRAFFIC",
+    "seed": 42,
+    "duration_ms": null,
+    "speed_kmh": null,
+    "mu": null,
+    "rain": null,
+    "visibility_m": null,
+    "delay_ms": 0,
+    "jitter_ms": 0,
+    "compare_baseline": true,
+    "faults": []
+  },
+  "duration_ms": 45000,
+  "elapsed_ms": 45000,
+  "complete": true,
+  "arbitrated": {
+    "controller": "arbitrated",
+    "metrics": {
+      "min_distance_m": 16.68398357853229,
+      "min_ttc_s": 3.010978766668805,
+      "min_margin_m": -23.77000720997144,
+      "peak_battery_temp_c": 44.0,
+      "collision": false,
+      "stop_request_ms": 8670,
+      "stopping_time_s": 2.536,
+      "stop_completed": true,
+      "minimum_margin_target_m": 15.0,
+      "minimum_margin_breached": true,
+      "minimum_clearance_below_15m": false
+    },
+    "timing": {
+      "bus_delivery_simulated": {
+        "count": 11044,
+        "p99_ms": 0,
+        "max_ms": 0,
+        "jitter_p99_ms": 0
+      },
+      "perception_to_command_simulated": {
+        "count": 1364,
+        "p99_ms": 9,
+        "max_ms": 9,
+        "jitter_p99_ms": 7
+      },
+      "compute_wall_clock_by_stage": {
+        "PER": {
+          "count": 1364,
+          "p99_ms": 0.1598,
+          "max_ms": 1.8764,
+          "jitter_p99_ms": 0.062
+        },
+        "NAV": {
+          "count": 451,
+          "p99_ms": 0.0614,
+          "max_ms": 0.1102,
+          "jitter_p99_ms": 0.051199999999999996
+        },
+        "SAF": {
+          "count": 4501,
+          "p99_ms": 0.0674,
+          "max_ms": 1.0056,
+          "jitter_p99_ms": 0.047400000000000005
+        },
+        "DYN": {
+          "count": 4501,
+          "p99_ms": 0.0368,
+          "max_ms": 1.0177,
+          "jitter_p99_ms": 0.0167
+        },
+        "CAB": {
+          "count": 226,
+          "p99_ms": 0.0341,
+          "max_ms": 1.1156,
+          "jitter_p99_ms": 0.0159
+        },
+        "arbitration": {
+          "count": 4501,
+          "p99_ms": 0.0243,
+          "max_ms": 0.0475,
+          "jitter_p99_ms": 0.009200000000000002
+        },
+        "engine_tick": {
+          "count": 45001,
+          "p99_ms": 0.2521,
+          "max_ms": 1.9076,
+          "jitter_p99_ms": 0.24639999999999998
+        }
+      },
+      "budget_ms": 50.0,
+      "bus_p99_within_budget": true,
+      "observed_reaction_p99_within_budget": true,
+      "perception_messages_published": 1364,
+      "perception_messages_observed_in_command": 1364
+    },
+    "ttl_drops": 1,
+    "bus_drops": 1,
+    "frames": 4501,
+    "final_mode": "NOMINAL",
+    "transitions": []
+  },
+  "baseline": {
+    "controller": "baseline",
+    "metrics": {
+      "min_distance_m": 0.0,
+      "min_ttc_s": 0.0,
+      "min_margin_m": -36.81951492541121,
+      "peak_battery_temp_c": 44.0,
+      "collision": true,
+      "stop_request_ms": 6500,
+      "stopping_time_s": null,
+      "stop_completed": false,
+      "minimum_margin_target_m": 15.0,
+      "minimum_margin_breached": true,
+      "minimum_clearance_below_15m": true
+    },
+    "timing": {
+      "bus_delivery_simulated": {
+        "count": 6543,
+        "p99_ms": 0,
+        "max_ms": 0,
+        "jitter_p99_ms": 0
+      },
+      "perception_to_command_simulated": {
+        "count": 0,
+        "p99_ms": null,
+        "max_ms": null,
+        "jitter_p99_ms": null
+      },
+      "compute_wall_clock_by_stage": {
+        "PER": {
+          "count": 1364,
+          "p99_ms": 0.1374,
+          "max_ms": 0.1864,
+          "jitter_p99_ms": 0.045700000000000005
+        },
+        "NAV": {
+          "count": 451,
+          "p99_ms": 0.0684,
+          "max_ms": 1.139,
+          "jitter_p99_ms": 0.046299999999999994
+        },
+        "DYN": {
+          "count": 4501,
+          "p99_ms": 0.058,
+          "max_ms": 32.4067,
+          "jitter_p99_ms": 0.0552
+        },
+        "CAB": {
+          "count": 226,
+          "p99_ms": 0.0351,
+          "max_ms": 0.0433,
+          "jitter_p99_ms": 0.010799999999999997
+        },
+        "baseline_control": {
+          "count": 4501,
+          "p99_ms": 0.0128,
+          "max_ms": 0.0328,
+          "jitter_p99_ms": 0.008199999999999999
+        },
+        "engine_tick": {
+          "count": 45001,
+          "p99_ms": 0.1726,
+          "max_ms": 32.5773,
+          "jitter_p99_ms": 0.1791
+        }
+      },
+      "budget_ms": 50.0,
+      "bus_p99_within_budget": true,
+      "observed_reaction_p99_within_budget": null,
+      "perception_messages_published": 1364,
+      "perception_messages_observed_in_command": 0
+    },
+    "ttl_drops": 0,
+    "bus_drops": 0,
+    "frames": 4501,
+    "final_mode": null,
+    "transitions": []
+  },
+  "delta_arbitrated_minus_baseline": {
+    "min_distance_m": 16.68398357853229,
+    "min_ttc_s": 3.010978766668805,
+    "stopping_time_s": null,
+    "peak_battery_temp_c": 0.0,
+    "min_margin_m": 13.049507715439773
+  },
+  "events": [
+    {
+      "t_ms": 0,
+      "source": "preset",
+      "title": "Traffic enters",
+      "description": "Configured vehicles move at their assigned speeds."
+    },
+    {
+      "t_ms": 5500,
+      "source": "preset",
+      "title": "Stationary obstruction",
+      "description": "An additional actor enters the center lane."
+    },
+    {
+      "t_ms": 12000,
+      "source": "preset",
+      "title": "Vulnerable road users",
+      "description": "Configured pedestrian or cyclist actors enter the route."
+    },
+    {
+      "t_ms": 19500,
+      "source": "preset",
+      "title": "Course clearance",
+      "description": "The course operator removes the temporary actors."
+    }
+  ],
+  "fault_schedule": []
+}

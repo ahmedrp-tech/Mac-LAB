@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+trace.json
+node_modules/
+frontend/dist/
+frontend/.test-build/
+output/
+data/
+*.egg-info/

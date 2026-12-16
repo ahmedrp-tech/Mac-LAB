@@ -1,0 +1,14 @@
+PASS auth redirect, one-click session, catalog
+PASS custom experiment creation
+PASS scheduled custom obstacle
+PASS start / live SSE / pause clock
+PASS injected Dynamics fault applied through engine
+PASS Three.js · 3D / cameras / baseline telemetry
+PASS results / paired metrics / four real charts
+PASS JSON download, 801 frames, final t=8000 ms
+PASS direct results route reload / reattach / generation reset
+PASS fault receipt cleared on create, attach, both reset paths and selected run deletion
+PASS responsive width 390px
+PASS mobile navigation has an accessible name
+PASS logout
+PASS no browser page errors

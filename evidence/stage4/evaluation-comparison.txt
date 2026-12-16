@@ -1,0 +1,3 @@
+39 Python backend, engine, generated API and scene adapter files match the saved Stage 2 source byte for byte.
+All 14 paired evaluations match Stage 3 after excluding host compute timing. The evaluation CSV is byte-identical.
+Preset A minimum clearance: 10.266781 m. Collision counts: 3 arbitrated, 8 baseline.

@@ -1,0 +1,295 @@
+{
+  "mode": "hardware",
+  "headed": false,
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 6GB Laptop GPU (0x000025AC) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "chromium": "159.0.8154.58",
+  "viewport": [
+    1536,
+    1024
+  ],
+  "scenario": "A",
+  "profiles": [
+    {
+      "profile": "low",
+      "median_fps": 24,
+      "fps": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "buffer": [
+        592,
+        325
+      ],
+      "draw_calls": [
+        107,
+        132,
+        133
+      ],
+      "triangles": [
+        114388,
+        152889,
+        152891
+      ],
+      "samples": [
+        {
+          "frames": 61,
+          "drawCalls": 107,
+          "triangles": 114388,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "fps": 24
+        },
+        {
+          "frames": 81,
+          "drawCalls": 107,
+          "triangles": 114388,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "fps": 24
+        },
+        {
+          "frames": 101,
+          "drawCalls": 133,
+          "triangles": 152891,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "fps": 24
+        },
+        {
+          "frames": 121,
+          "drawCalls": 132,
+          "triangles": 152889,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "fps": 24
+        },
+        {
+          "frames": 141,
+          "drawCalls": 132,
+          "triangles": 152889,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "fps": 24
+        },
+        {
+          "frames": 161,
+          "drawCalls": 132,
+          "triangles": 152889,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "fps": 24
+        },
+        {
+          "frames": 181,
+          "drawCalls": 132,
+          "triangles": 152889,
+          "width": 592,
+          "height": 325,
+          "profile": "low",
+          "fps": 24
+        }
+      ]
+    },
+    {
+      "profile": "balanced",
+      "median_fps": 36,
+      "fps": [
+        36,
+        36,
+        36,
+        38,
+        37,
+        36,
+        37
+      ],
+      "buffer": [
+        987,
+        543
+      ],
+      "draw_calls": [
+        108,
+        133,
+        227,
+        277,
+        279
+      ],
+      "triangles": [
+        114390,
+        152891,
+        229694,
+        306696,
+        306700
+      ],
+      "samples": [
+        {
+          "frames": 286,
+          "drawCalls": 108,
+          "triangles": 114390,
+          "width": 987,
+          "height": 543,
+          "profile": "balanced",
+          "fps": 36
+        },
+        {
+          "frames": 316,
+          "drawCalls": 108,
+          "triangles": 114390,
+          "width": 987,
+          "height": 543,
+          "profile": "balanced",
+          "fps": 36
+        },
+        {
+          "frames": 346,
+          "drawCalls": 108,
+          "triangles": 114390,
+          "width": 987,
+          "height": 543,
+          "profile": "balanced",
+          "fps": 36
+        },
+        {
+          "frames": 377,
+          "drawCalls": 227,
+          "triangles": 229694,
+          "width": 987,
+          "height": 543,
+          "profile": "balanced",
+          "fps": 38
+        },
+        {
+          "frames": 407,
+          "drawCalls": 279,
+          "triangles": 306700,
+          "width": 987,
+          "height": 543,
+          "profile": "balanced",
+          "fps": 37
+        },
+        {
+          "frames": 436,
+          "drawCalls": 133,
+          "triangles": 152891,
+          "width": 987,
+          "height": 543,
+          "profile": "balanced",
+          "fps": 36
+        },
+        {
+          "frames": 467,
+          "drawCalls": 277,
+          "triangles": 306696,
+          "width": 987,
+          "height": 543,
+          "profile": "balanced",
+          "fps": 37
+        }
+      ]
+    },
+    {
+      "profile": "high",
+      "median_fps": 53,
+      "fps": [
+        50,
+        54,
+        53,
+        54,
+        52,
+        51,
+        54
+      ],
+      "buffer": [
+        987,
+        543
+      ],
+      "draw_calls": [
+        227,
+        277,
+        278,
+        279
+      ],
+      "triangles": [
+        229694,
+        306696,
+        306698,
+        306700
+      ],
+      "samples": [
+        {
+          "frames": 620,
+          "drawCalls": 227,
+          "triangles": 229694,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "fps": 50
+        },
+        {
+          "frames": 664,
+          "drawCalls": 227,
+          "triangles": 229694,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "fps": 54
+        },
+        {
+          "frames": 707,
+          "drawCalls": 227,
+          "triangles": 229694,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "fps": 53
+        },
+        {
+          "frames": 751,
+          "drawCalls": 227,
+          "triangles": 229694,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "fps": 54
+        },
+        {
+          "frames": 793,
+          "drawCalls": 279,
+          "triangles": 306700,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "fps": 52
+        },
+        {
+          "frames": 836,
+          "drawCalls": 278,
+          "triangles": 306698,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "fps": 51
+        },
+        {
+          "frames": 880,
+          "drawCalls": 277,
+          "triangles": 306696,
+          "width": 987,
+          "height": 543,
+          "profile": "high",
+          "fps": 54
+        }
+      ]
+    }
+  ]
+}

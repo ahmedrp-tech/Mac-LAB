@@ -1,0 +1,4 @@
+CLI --serve-web launched a real HTTP listener.
+Injected live DYN fault while SSE was open at simulation t=10 ms.
+Live SSE delivered 201 real frames per controller, shared fault recorded, both trace downloads passed.
+Logout revoked access. HTTP smoke test PASS.

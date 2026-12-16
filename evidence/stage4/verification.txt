@@ -1,0 +1,9 @@
+Scenario A capture 4069 ms; real gap 23.609868744991378 m; rain 0.8
+PASS four actual cameras, keyboard orbit, fullscreen, truth gap overlay and mobile
+Chromium 159.0.8154.58, ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+{"profile": "low", "buffer": [592, 325], "windowFPS": [1, 4, 4, 4], "medianFPS": 4.0, "sampledDrawCalls": [107], "sampledTriangles": [114388]}
+{"profile": "balanced", "buffer": [987, 543], "windowFPS": [2, 2, 2, 3], "medianFPS": 2.0, "sampledDrawCalls": [133, 277], "sampledTriangles": [152891, 306696]}
+{"profile": "high", "buffer": [987, 543], "windowFPS": [2, 2, 2, 2], "medianFPS": 2.0, "sampledDrawCalls": [277], "sampledTriangles": [306696]}
+PASS live rendering profiles and no page errors
+PASS native WebGL fallback draws when the local GLB fails to load
+PASS Canvas fallback draws with WebGL disabled

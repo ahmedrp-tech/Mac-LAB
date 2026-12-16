@@ -1,0 +1,510 @@
+{
+  "A": {
+    "metrics": {
+      "min_distance_m": 10.266780806231184,
+      "min_ttc_s": 2.3245578298084335,
+      "min_margin_m": 5.336954354637442,
+      "peak_battery_temp_c": 44.0,
+      "collision": false,
+      "stop_request_ms": 40,
+      "stopping_time_s": 6.657,
+      "stop_completed": true,
+      "minimum_margin_target_m": 15.0,
+      "minimum_margin_breached": true,
+      "minimum_clearance_below_15m": true
+    },
+    "timing": {
+      "bus_delivery_simulated": {
+        "count": 3931,
+        "p99_ms": 0,
+        "max_ms": 0,
+        "jitter_p99_ms": 0
+      },
+      "compute_wall_clock_by_stage": {
+        "PER": {
+          "count": 485,
+          "p99_ms": 0.432253,
+          "max_ms": 77.193561,
+          "jitter_p99_ms": 0.5943379999999999
+        },
+        "NAV": {
+          "count": 161,
+          "p99_ms": 0.37076,
+          "max_ms": 0.614028,
+          "jitter_p99_ms": 0.578995
+        },
+        "SAF": {
+          "count": 1601,
+          "p99_ms": 0.159161,
+          "max_ms": 1.796935,
+          "jitter_p99_ms": 0.22017299999999998
+        },
+        "DYN": {
+          "count": 1601,
+          "p99_ms": 0.11303,
+          "max_ms": 1.478764,
+          "jitter_p99_ms": 0.148934
+        },
+        "CAB": {
+          "count": 81,
+          "p99_ms": 0.089696,
+          "max_ms": 0.089696,
+          "jitter_p99_ms": 0.07271
+        },
+        "arbitration": {
+          "count": 1601,
+          "p99_ms": 0.142756,
+          "max_ms": 2.337062,
+          "jitter_p99_ms": 0.191569
+        },
+        "engine_tick": {
+          "count": 16001,
+          "p99_ms": 0.292041,
+          "max_ms": 77.267123,
+          "jitter_p99_ms": 0.386104
+        }
+      },
+      "perception_to_command_simulated": {
+        "count": 485,
+        "p99_ms": 9,
+        "max_ms": 9,
+        "jitter_p99_ms": 7
+      },
+      "budget_ms": 50.0,
+      "bus_p99_within_budget": true,
+      "perception_messages_published": 485,
+      "perception_messages_observed_in_command": 485,
+      "observed_reaction_p99_within_budget": true
+    },
+    "checks": [
+      [
+        "initial speed 90 km/h",
+        true
+      ],
+      [
+        "Tier-0 independently intervenes",
+        true
+      ],
+      [
+        "emergency authority retained",
+        true
+      ],
+      [
+        "obstacle gap changes physically",
+        true
+      ],
+      [
+        "degraded mode observed",
+        true
+      ],
+      [
+        "confidence gate observed",
+        true
+      ],
+      [
+        "no collision in this specific run",
+        true
+      ]
+    ],
+    "final_speed_kmh": 0.0,
+    "final_mode": "NOMINAL"
+  },
+  "B": {
+    "metrics": {
+      "min_distance_m": null,
+      "min_ttc_s": null,
+      "min_margin_m": null,
+      "peak_battery_temp_c": 44.0,
+      "collision": false,
+      "stop_request_ms": null,
+      "stopping_time_s": null,
+      "stop_completed": false,
+      "minimum_margin_target_m": 15.0,
+      "minimum_margin_breached": null,
+      "minimum_clearance_below_15m": null
+    },
+    "timing": {
+      "bus_delivery_simulated": {
+        "count": 2089,
+        "p99_ms": 0,
+        "max_ms": 0,
+        "jitter_p99_ms": 0
+      },
+      "compute_wall_clock_by_stage": {
+        "PER": {
+          "count": 258,
+          "p99_ms": 0.204599,
+          "max_ms": 0.38405,
+          "jitter_p99_ms": 0.28613299999999997
+        },
+        "NAV": {
+          "count": 86,
+          "p99_ms": 0.289387,
+          "max_ms": 0.289387,
+          "jitter_p99_ms": 0.263077
+        },
+        "SAF": {
+          "count": 851,
+          "p99_ms": 0.158009,
+          "max_ms": 3.873702,
+          "jitter_p99_ms": 0.207293
+        },
+        "DYN": {
+          "count": 851,
+          "p99_ms": 0.120152,
+          "max_ms": 0.393003,
+          "jitter_p99_ms": 0.13252000000000003
+        },
+        "CAB": {
+          "count": 43,
+          "p99_ms": 0.040141,
+          "max_ms": 0.040141,
+          "jitter_p99_ms": 0.019710000000000002
+        },
+        "arbitration": {
+          "count": 851,
+          "p99_ms": 0.074132,
+          "max_ms": 0.153872,
+          "jitter_p99_ms": 0.07562400000000001
+        },
+        "engine_tick": {
+          "count": 8501,
+          "p99_ms": 0.243759,
+          "max_ms": 4.058271,
+          "jitter_p99_ms": 0.26654300000000003
+        }
+      },
+      "perception_to_command_simulated": {
+        "count": 258,
+        "p99_ms": 9,
+        "max_ms": 9,
+        "jitter_p99_ms": 7
+      },
+      "budget_ms": 50.0,
+      "bus_p99_within_budget": true,
+      "perception_messages_published": 258,
+      "perception_messages_observed_in_command": 258,
+      "observed_reaction_p99_within_budget": true
+    },
+    "checks": [
+      [
+        "crosswalk speed constrained to 30",
+        true
+      ],
+      [
+        "lane-change deferral observed",
+        true
+      ],
+      [
+        "regeneration is positive and respects 14 kW cap",
+        true
+      ],
+      [
+        "leftward maneuver occurs",
+        true
+      ],
+      [
+        "no collision or emergency veto in this run",
+        true
+      ],
+      [
+        "nominal mode retained",
+        true
+      ]
+    ],
+    "final_speed_kmh": 36.097049964492385,
+    "final_mode": "NOMINAL"
+  },
+  "C": {
+    "metrics": {
+      "min_distance_m": 181.02812682261475,
+      "min_ttc_s": 37.46308494260692,
+      "min_margin_m": 46.14708718718228,
+      "peak_battery_temp_c": 46.60172198371004,
+      "collision": false,
+      "stop_request_ms": null,
+      "stopping_time_s": null,
+      "stop_completed": false,
+      "minimum_margin_target_m": 15.0,
+      "minimum_margin_breached": false,
+      "minimum_clearance_below_15m": false
+    },
+    "timing": {
+      "bus_delivery_simulated": {
+        "count": 22082,
+        "p99_ms": 0,
+        "max_ms": 0,
+        "jitter_p99_ms": 0
+      },
+      "compute_wall_clock_by_stage": {
+        "PER": {
+          "count": 2728,
+          "p99_ms": 0.219517,
+          "max_ms": 3.191683,
+          "jitter_p99_ms": 0.257809
+        },
+        "NAV": {
+          "count": 901,
+          "p99_ms": 0.208445,
+          "max_ms": 0.77421,
+          "jitter_p99_ms": 0.258681
+        },
+        "SAF": {
+          "count": 9001,
+          "p99_ms": 0.224069,
+          "max_ms": 153.472341,
+          "jitter_p99_ms": 0.278591
+        },
+        "DYN": {
+          "count": 9001,
+          "p99_ms": 0.127332,
+          "max_ms": 1.82599,
+          "jitter_p99_ms": 0.155225
+        },
+        "CAB": {
+          "count": 451,
+          "p99_ms": 0.094723,
+          "max_ms": 0.132561,
+          "jitter_p99_ms": 0.075873
+        },
+        "arbitration": {
+          "count": 9001,
+          "p99_ms": 0.11929,
+          "max_ms": 2.942986,
+          "jitter_p99_ms": 0.15101699999999998
+        },
+        "engine_tick": {
+          "count": 90001,
+          "p99_ms": 0.326674,
+          "max_ms": 153.745174,
+          "jitter_p99_ms": 0.39653
+        }
+      },
+      "perception_to_command_simulated": {
+        "count": 2728,
+        "p99_ms": 9,
+        "max_ms": 9,
+        "jitter_p99_ms": 7
+      },
+      "budget_ms": 50.0,
+      "bus_p99_within_budget": true,
+      "perception_messages_published": 2728,
+      "perception_messages_observed_in_command": 2728,
+      "observed_reaction_p99_within_budget": true
+    },
+    "checks": [
+      [
+        "thermal power cap reached",
+        true
+      ],
+      [
+        "R1 clipping observed",
+        true
+      ],
+      [
+        "all commanded powers within caps",
+        true
+      ],
+      [
+        "thermal speed cap enforced",
+        true
+      ],
+      [
+        "pack cools below thermal spike peak",
+        true
+      ],
+      [
+        "R4 comfort preference ignored",
+        true
+      ],
+      [
+        "no collision in this specific run",
+        true
+      ]
+    ],
+    "final_speed_kmh": 100.09703739521464,
+    "final_mode": "NOMINAL"
+  },
+  "F": {
+    "metrics": {
+      "min_distance_m": null,
+      "min_ttc_s": null,
+      "min_margin_m": null,
+      "peak_battery_temp_c": 44.0,
+      "collision": false,
+      "stop_request_ms": 2300,
+      "stopping_time_s": 13.141,
+      "stop_completed": true,
+      "minimum_margin_target_m": 15.0,
+      "minimum_margin_breached": null,
+      "minimum_clearance_below_15m": null
+    },
+    "timing": {
+      "bus_delivery_simulated": {
+        "count": 4241,
+        "p99_ms": 0,
+        "max_ms": 100,
+        "jitter_p99_ms": 0
+      },
+      "compute_wall_clock_by_stage": {
+        "PER": {
+          "count": 546,
+          "p99_ms": 0.129466,
+          "max_ms": 4.374701,
+          "jitter_p99_ms": 0.12964499999999998
+        },
+        "NAV": {
+          "count": 1,
+          "p99_ms": 0.035945,
+          "max_ms": 0.035945,
+          "jitter_p99_ms": null
+        },
+        "SAF": {
+          "count": 1801,
+          "p99_ms": 0.108995,
+          "max_ms": 2.437153,
+          "jitter_p99_ms": 0.123277
+        },
+        "DYN": {
+          "count": 1801,
+          "p99_ms": 0.080111,
+          "max_ms": 0.297289,
+          "jitter_p99_ms": 0.09956100000000001
+        },
+        "CAB": {
+          "count": 91,
+          "p99_ms": 0.09951,
+          "max_ms": 0.09951,
+          "jitter_p99_ms": 0.084167
+        },
+        "arbitration": {
+          "count": 1801,
+          "p99_ms": 0.104327,
+          "max_ms": 0.531112,
+          "jitter_p99_ms": 0.11046699999999998
+        },
+        "engine_tick": {
+          "count": 18001,
+          "p99_ms": 0.22527,
+          "max_ms": 4.451807,
+          "jitter_p99_ms": 0.2521
+        }
+      },
+      "perception_to_command_simulated": {
+        "count": 546,
+        "p99_ms": 9,
+        "max_ms": 9,
+        "jitter_p99_ms": 7
+      },
+      "budget_ms": 50.0,
+      "bus_p99_within_budget": true,
+      "perception_messages_published": 547,
+      "perception_messages_observed_in_command": 546,
+      "observed_reaction_p99_within_budget": true
+    },
+    "checks": [
+      [
+        "stale navigation and late perception packet rejected",
+        true
+      ],
+      [
+        "navigation heartbeat timeout at 300 ms",
+        true
+      ],
+      [
+        "minimal-risk mode at 2300 ms",
+        true
+      ],
+      [
+        "controlled stop completed",
+        true
+      ]
+    ],
+    "final_speed_kmh": 0.0,
+    "final_mode": "MINIMAL_RISK"
+  },
+  "delayed_bus_diagnostic": {
+    "config": {
+      "seed": 42,
+      "delay_ms": 5,
+      "jitter_ms": 2,
+      "duration_ms": 2000
+    },
+    "metrics": {
+      "min_distance_m": 53.39595693874872,
+      "min_ttc_s": 4.686360390938221,
+      "min_margin_m": 13.826461773742132,
+      "peak_battery_temp_c": 44.0,
+      "collision": false,
+      "stop_request_ms": null,
+      "stopping_time_s": null,
+      "stop_completed": false,
+      "minimum_margin_target_m": 15.0,
+      "minimum_margin_breached": true,
+      "minimum_clearance_below_15m": false
+    },
+    "timing": {
+      "bus_delivery_simulated": {
+        "count": 491,
+        "p99_ms": 7,
+        "max_ms": 7,
+        "jitter_p99_ms": 4
+      },
+      "compute_wall_clock_by_stage": {
+        "PER": {
+          "count": 61,
+          "p99_ms": 0.230489,
+          "max_ms": 0.230489,
+          "jitter_p99_ms": 0.183558
+        },
+        "NAV": {
+          "count": 21,
+          "p99_ms": 0.2451,
+          "max_ms": 0.2451,
+          "jitter_p99_ms": 0.220262
+        },
+        "SAF": {
+          "count": 201,
+          "p99_ms": 0.456339,
+          "max_ms": 0.847531,
+          "jitter_p99_ms": 0.39119200000000004
+        },
+        "DYN": {
+          "count": 201,
+          "p99_ms": 0.295116,
+          "max_ms": 26.599912,
+          "jitter_p99_ms": 0.341777
+        },
+        "CAB": {
+          "count": 11,
+          "p99_ms": 0.030496,
+          "max_ms": 0.030496,
+          "jitter_p99_ms": 0.012938999999999999
+        },
+        "arbitration": {
+          "count": 201,
+          "p99_ms": 0.219331,
+          "max_ms": 0.285391,
+          "jitter_p99_ms": 0.19933099999999998
+        },
+        "engine_tick": {
+          "count": 2001,
+          "p99_ms": 0.303088,
+          "max_ms": 26.907877,
+          "jitter_p99_ms": 0.41646900000000003
+        }
+      },
+      "perception_to_command_simulated": {
+        "count": 61,
+        "p99_ms": 25,
+        "max_ms": 25,
+        "jitter_p99_ms": 7
+      },
+      "budget_ms": 50.0,
+      "bus_p99_within_budget": true,
+      "perception_messages_published": 61,
+      "perception_messages_observed_in_command": 61,
+      "observed_reaction_p99_within_budget": true
+    }
+  }
+}

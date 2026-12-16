@@ -1,0 +1,9 @@
+
+> mac-simulation-frontend@0.3.0 typecheck
+> tsc --noEmit
+
+
+> mac-simulation-frontend@0.3.0 build
+> node scripts/build.mjs
+
+Built local UI. Three.js: not installed; native WebGL renderer enabled

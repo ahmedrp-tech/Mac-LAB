@@ -1,0 +1,2 @@
+Verified docs/openapi.json
+Verified frontend/src/api/types.generated.ts

@@ -1,0 +1,12 @@
+Chromium 159.0.8154.58 · ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 6GB Laptop GPU (0x000025AC) Direct3D11 vs_5_0 ps_5_0, D3D11)
+PASS browser accepted preset A through 16000 ms
+PASS browser accepted preset B through 8500 ms
+PASS browser accepted preset C through 90000 ms
+PASS browser accepted preset F through 18000 ms
+PASS browser accepted preset CUSTOM through 20000 ms
+PASS all nine UI fault submissions became typed engine events and trace changes
+PASS cameras, keyboard and responsive viewport, idle render and engine HUD at 3880 ms
+PASS results and comparison with prior WebGL context released
+PASS loopback-only delivery, 33 local assets, and no browser or shader errors
+PASS WebGL · 3D after forcing fallback
+PASS Canvas · 2D fallback after forcing fallback

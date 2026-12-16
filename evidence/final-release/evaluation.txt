@@ -1,0 +1,15 @@
+preset_A: collision=False/True; min clearance=10.266780806231184/0.0
+preset_B: collision=False/False; min clearance=16.63173654555553/10.763370625806077
+preset_C: collision=False/False; min clearance=104.0583278764983/104.64809837650002
+preset_F: collision=False/False; min clearance=None/None
+grid_v60_mu0.4_gap50: collision=False/True; min clearance=11.38100759999958/0.0
+grid_v60_mu0.4_gap100: collision=False/False; min clearance=15.652629257924271/13.899120915226604
+grid_v60_mu0.8_gap50: collision=False/True; min clearance=11.38100759999958/0.0
+grid_v60_mu0.8_gap100: collision=False/False; min clearance=16.927130177173417/2.9342576481802225
+grid_v90_mu0.4_gap50: collision=True/True; min clearance=0.0/0.0
+grid_v90_mu0.4_gap100: collision=False/True; min clearance=14.656373099979483/0.0
+grid_v90_mu0.8_gap50: collision=True/True; min clearance=0.0/0.0
+grid_v90_mu0.8_gap100: collision=False/True; min clearance=14.656373099979483/0.0
+custom_dropout: collision=False/True; min clearance=9.656373099979477/0.0
+delayed_bus: collision=True/True; min clearance=0.0/0.0
+14 paired runs; collisions: {'arbitrated': 3, 'baseline': 9}; both=3; neither=5

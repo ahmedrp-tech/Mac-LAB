@@ -1,0 +1,20 @@
+{
+  "scenario": "TRAFFIC",
+  "seed": 42,
+  "duration_ms": 60000,
+  "speed_kmh": 64,
+  "rain": 0.55,
+  "mu": 0.55,
+  "visibility_m": 95,
+  "compare_baseline": true,
+  "traffic": {
+    "vehicle_count": 8,
+    "traffic_speed_kmh": 54,
+    "density": "dense",
+    "lanes": 3,
+    "stationary_obstacle": true,
+    "pedestrians": true,
+    "cyclists": true,
+    "recovery": true
+  }
+}

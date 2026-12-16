@@ -1,0 +1,9 @@
+Nominal clear road at 60 km/h: 801 frames; zero stop requests
+Paired probe inputs: [{"t_ms": 1000, "fault": {"kind": "kill_agent", "agent": "SAF"}}, {"t_ms": 6000, "fault": {"kind": "sudden_obstacle", "distance_m": 10.0}}]
+arbitrated ego, obstacle, gap (m): 63.739 73.737 9.998
+baseline ego, obstacle, gap (m): 100.0 73.737 -26.263
+Side contact: x starts at -1.69 m, adjacent x=-3.6 m; both at 15 m/s; after 100 ms ego x= -1.793 signed gap= -0.2 collision= False
+arbitrated SAF frame at t=0: {'alive': False, 'last_beat_ms': 0, 'timed_out': False}
+baseline SAF frame at t=0: {'alive': False, 'last_beat_ms': 0, 'timed_out': False}
+Arbitrated SAF absent at startup: stop requested at t=0, mode at 100 ms = SAFE_STOP
+Preset A baseline, obstacle='obj-1', 3830–3840 ms: telemetry gaps 0.025 to -0.225 m; rendered mesh centers Z -4.225 to 4.425 m

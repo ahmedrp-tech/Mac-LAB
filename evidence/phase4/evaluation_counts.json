@@ -1,0 +1,11 @@
+{
+  "pairs": 14,
+  "collisions": {
+    "arbitrated": 3,
+    "baseline": 8
+  },
+  "both": 3,
+  "neither": 6,
+  "only_arbitrated": 0,
+  "only_baseline": 5
+}

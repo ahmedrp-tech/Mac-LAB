@@ -1,0 +1,48 @@
+
+> mac-simulation-frontend@0.2.0 typecheck
+> tsc --noEmit
+
+
+> mac-simulation-frontend@0.2.0 test
+> tsc --module commonjs --moduleResolution node --outDir .test-build --noEmit false && node --test tests/*.test.cjs
+
+TAP version 13
+# Subtest: consume a real server frame, suppress duplicates and reset generation
+ok 1 - consume a real server frame, suppress duplicates and reset generation
+  ---
+  duration_ms: 0.811435
+  type: 'test'
+  ...
+# Subtest: gaps are not silently accepted
+ok 2 - gaps are not silently accepted
+  ---
+  duration_ms: 0.369418
+  type: 'test'
+  ...
+# Subtest: store subscriptions expose incremental server state
+ok 3 - store subscriptions expose incremental server state
+  ---
+  duration_ms: 0.249918
+  type: 'test'
+  ...
+# Subtest: 3D adapter uses actual position and sensor values
+ok 4 - 3D adapter uses actual position and sensor values
+  ---
+  duration_ms: 0.361356
+  type: 'test'
+  ...
+# Subtest: chart adapter preserves missing readings and actual power cap
+ok 5 - chart adapter preserves missing readings and actual power cap
+  ---
+  duration_ms: 1.242767
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 54.633276

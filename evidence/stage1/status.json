@@ -1,0 +1,47 @@
+[
+  {
+    "gate": "python_tests",
+    "status": "PASS",
+    "exit_code": 0
+  },
+  {
+    "gate": "scenario_checks",
+    "status": "PASS",
+    "exit_code": 0
+  },
+  {
+    "gate": "contract",
+    "status": "PASS",
+    "exit_code": 0
+  },
+  {
+    "gate": "frontend_tests",
+    "status": "PASS",
+    "exit_code": 0
+  },
+  {
+    "gate": "typecheck",
+    "status": "PASS",
+    "exit_code": 0
+  },
+  {
+    "gate": "frontend_build",
+    "status": "PASS",
+    "exit_code": 0
+  },
+  {
+    "gate": "http_smoke",
+    "status": "NOT PASSED",
+    "exit_code": 1
+  },
+  {
+    "gate": "evaluation",
+    "status": "PASS",
+    "exit_code": 0
+  },
+  {
+    "gate": "browser",
+    "status": "NOT RUN",
+    "exit_code": null
+  }
+]

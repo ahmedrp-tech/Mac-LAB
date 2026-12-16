@@ -1,0 +1,2 @@
+PASS lab has no page overflow at 11 widths spanning 320–1440 px.
+PASS examiner action visible at entry and paired results table scrolls inside its region at 390 px.

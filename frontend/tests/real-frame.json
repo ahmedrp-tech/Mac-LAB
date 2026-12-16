@@ -1,0 +1,202 @@
+{
+  "t_ms": 100,
+  "controller": "arbitrated",
+  "distance_m": 93.27590582500004,
+  "ttc_s": 3.737204489009111,
+  "margin_m": 6.318556010012372,
+  "rain_intensity": 0.8,
+  "target_lateral_m": 0.0,
+  "position_m": 2.4990913287500005,
+  "lateral_m": 0.0,
+  "speed_kmh": 89.851455,
+  "speed_cmd_kmh": 0.0,
+  "actual_accel_ms2": -1.2650000000000716,
+  "decel_ms2": 1.2650000000000008,
+  "decel_target_ms2": 3.8,
+  "battery_temp_c": 43.99624155455828,
+  "power_kw": 3.620991584778686,
+  "power_cmd_kw": 0.0,
+  "power_cap_kw": 120.0,
+  "regen_kw": 15.0,
+  "energy_used_kwh": 0.0002896402930491136,
+  "energy_recovered_kwh": 0.00022914146282930424,
+  "collision": false,
+  "mu": 0.4,
+  "visibility_m": 40.0,
+  "health": {
+    "camera": 0.41,
+    "lidar": 0.55,
+    "radar": 0.7
+  },
+  "mode": "DEGRADED",
+  "cabin_fallback": "normal",
+  "signals": {
+    "brake": true,
+    "turn": "none",
+    "hazard": false
+  },
+  "navigation": {
+    "maneuver": "keep_lane",
+    "v_kmh": 63.721352861570686,
+    "overtake": false,
+    "note": "veto: hold lane, slow",
+    "p_req_kw": 9.0
+  },
+  "cabin": {
+    "hud": "",
+    "voice": "",
+    "hazard_lights": false,
+    "soft_pref": null,
+    "ac_kw": 1.2
+  },
+  "fallback_voice": null,
+  "agents": {
+    "PER": {
+      "alive": true,
+      "last_beat_ms": 99,
+      "timed_out": false
+    },
+    "NAV": {
+      "alive": true,
+      "last_beat_ms": 100,
+      "timed_out": false
+    },
+    "SAF": {
+      "alive": true,
+      "last_beat_ms": 100,
+      "timed_out": false
+    },
+    "DYN": {
+      "alive": true,
+      "last_beat_ms": 100,
+      "timed_out": false
+    },
+    "CAB": {
+      "alive": true,
+      "last_beat_ms": 0,
+      "timed_out": false
+    }
+  },
+  "obstacles": [
+    {
+      "id": "obj-1",
+      "kind": "unknown",
+      "distance_m": 93.27590582500004,
+      "position_m": 95.77499715375004,
+      "lateral_m": 0.0,
+      "speed_ms": 0.0
+    }
+  ],
+  "decision": {
+    "v_cmd": 0.0,
+    "p_cmd": 0.0,
+    "rule": "R0",
+    "fired": [
+      "R0",
+      "R2",
+      "R3"
+    ],
+    "veto": true,
+    "brake_ms2": 3.8,
+    "cabin_ignored": false,
+    "notes": [
+      "track conf 0.58 < 0.60: speed gate 55.8 km/h over 40 m",
+      "veto: clamp to safe envelope, brake 3.8 m/s2"
+    ],
+    "clamp": "v: nav=63.7 safety=0.0 thermal=inf mode=0.0 gate=55.8 -> 0.0 km/h | p: demand=9.0 limit=120.0 -> 9.0 kW | propulsion request suppressed for stop",
+    "stop_requested": true,
+    "fallback_decel": 0.0,
+    "lane_change_allowed": false,
+    "pull_over_requested": false,
+    "audio_only": false,
+    "p_limit_kw": 120.0,
+    "decel_max": null,
+    "chiller": false
+  },
+  "safety": {
+    "veto": true,
+    "v_max": 0.0,
+    "brake_ms2": 3.8,
+    "decel_max": null,
+    "lane_change": "none",
+    "reason": "unsafe longitudinal margin/TTC",
+    "margin_m": 6.334954159604493,
+    "margin_ok": false,
+    "defer_s": 0.0,
+    "constraint": true,
+    "fresh": true,
+    "ttc_s": 3.7380150830313443,
+    "perception_seq": 4
+  },
+  "ttl_drops": 0,
+  "total_bus_drops": 0,
+  "messages": [
+    {
+      "topic": "world.state",
+      "sender": "PER",
+      "seq": 4,
+      "age_ms": 1,
+      "ttl_ms": 66,
+      "confidence": 0.58,
+      "expired": false
+    },
+    {
+      "topic": "hazard.event",
+      "sender": "PER",
+      "seq": 1,
+      "age_ms": 67,
+      "ttl_ms": 100,
+      "confidence": 0.58,
+      "expired": false
+    },
+    {
+      "topic": "plan.proposal",
+      "sender": "NAV",
+      "seq": 2,
+      "age_ms": 0,
+      "ttl_ms": 200,
+      "confidence": 0.95,
+      "expired": false
+    },
+    {
+      "topic": "limits.envelope",
+      "sender": "DYN",
+      "seq": 11,
+      "age_ms": 0,
+      "ttl_ms": 20,
+      "confidence": 1.0,
+      "expired": false
+    },
+    {
+      "topic": "safety.decision",
+      "sender": "SAF",
+      "seq": 11,
+      "age_ms": 0,
+      "ttl_ms": 20,
+      "confidence": 1.0,
+      "expired": false
+    },
+    {
+      "topic": "cabin.advisory",
+      "sender": "CAB",
+      "seq": 1,
+      "age_ms": 100,
+      "ttl_ms": 400,
+      "confidence": 0.9,
+      "expired": false
+    }
+  ],
+  "metrics": {
+    "min_distance_m": 93.27590582500004,
+    "min_ttc_s": 3.737204489009111,
+    "min_margin_m": 6.318556010012372,
+    "peak_battery_temp_c": 44.0,
+    "collision": false,
+    "stop_request_ms": 40,
+    "stopping_time_s": null,
+    "stop_completed": false,
+    "minimum_margin_target_m": 15.0,
+    "minimum_margin_breached": true,
+    "minimum_clearance_below_15m": false
+  }
+}

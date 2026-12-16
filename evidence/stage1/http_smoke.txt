@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\USER\AppData\Local\Temp\mac-lab-audit-9f142444\scripts\smoke_web.py", line 82, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\USER\AppData\Local\Temp\mac-lab-audit-9f142444\scripts\smoke_web.py", line 31, in main
+    assert c.get('/api/v1/unknown').status_code==404
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+PASS prebuilt SPA root and direct routes
