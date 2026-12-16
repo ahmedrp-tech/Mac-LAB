@@ -186,3 +186,9 @@ Sensor/weather, collision, lane geometry, thermal and power models remain simpli
 Run `python -m scripts.verify_release --frontend --evaluate` after installing the development and frontend dependencies; add `--browser` after installing `requirements-browser.txt` and Playwright Chromium. A failing gate exits nonzero; unrequested gates are marked NOT RUN. `verify_lab.cmd` runs the verification entry point on Windows. Use the Reconnect button if telemetry cannot resume automatically. [Final evidence](evidence/final-release/README.md) · [Engineering report](docs/final_report.md) · [Defense runbook](docs/defense_checklist.md) · [Acceptance matrix](docs/final_acceptance.md)
 
 A printable report is included as `docs/MAC_Lab_Final_Report.pdf`.
+
+## License
+
+Released under the [MIT License](LICENSE), © 2026 Ahmed Sameh Ibrahim.
+
+Bundled third-party assets keep their own licenses: see the [asset credits](frontend/src/media/track/credits.txt) and the vendored Three.js license at `frontend/dist/assets/vendor/three/LICENSE`.
