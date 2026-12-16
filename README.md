@@ -1,4 +1,4 @@
-# MAC LAB — Final graduation release
+# MAC LAB 
 
 A local educational, rule-based multi-agent vehicle simulation with a real Python engine, paired baseline, typed API, live telemetry and an interactive browser lab. **The ZIP includes the prebuilt offline-capable UI** (`frontend/dist`); no separate frontend server or Node installation is needed for normal execution. The current build uses Three.js for the primary viewport. See [PROGRESS.md](PROGRESS.md) for the latest verification and browser evidence.
 
