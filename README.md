@@ -4,9 +4,11 @@ A local, rule-based multi-agent driving simulation for studying automotive safet
 
 It was built as a graduation project, and it runs entirely on your machine: one Python process serves the API and a prebuilt offline web UI, so normal use needs no cloud account, external service or Node installation. See [PROGRESS.md](PROGRESS.md) for verification evidence.
 
-| Cockpit view: Scenario A with rain and a stalled vehicle | Run results: paired telemetry and safety metrics |
+| Chase view: Scenario A, rain and a stalled vehicle ahead | Cockpit view: driver's eye with live safety metrics |
 |---|---|
-| ![Cockpit view](evidence/stage7/cockpit.png) | ![Run results](evidence/stage7/results.png) |
+| ![Chase view](evidence/stage7/chase.png) | ![Cockpit view](evidence/stage7/cockpit.png) |
+
+![Run results: paired telemetry, safety metrics and the recorded event log](evidence/stage7/results.png)
 
 The December 15, 2026 approved build includes the animated landing page and the updated Simulation workspace. [Approved release evidence](evidence/approved-release/README.md)
 
